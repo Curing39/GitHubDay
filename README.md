@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-5_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-27-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-5_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-28-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
