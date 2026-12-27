@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-5_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-28-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-11_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-28-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,12 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-28` | **LocalMaxxer v0.3.0** | 纯 Rust + Vulkan 固态流式直读，8GB 显卡 + 16GB 内存跑通七千亿满血大模型 | `Win/Linux · N卡/老A卡通用 · 381★ · MIT` | [GitHub 直达](https://github.com/LocalMaxxer/LocalMaxxer) |
+| `2026-12-28` | **unslop-anything v4.1.0** | 专治 AI 生成界面“浓浓塑料味”，24 分制逐屏体检与去套路重构技能包 | `全编程代理通用 · 5.3k★ · MIT` | [GitHub 直达](https://github.com/erkamyaman/unslop-anything) |
+| `2026-12-28` | **Agent Reach v1.6.3** | 给本地编程智能体补齐小红书、B站、小宇宙与雪球等 14 大平台直读通道 | `跨平台 · 126k★ · MIT` | [GitHub 直达](https://github.com/Panniantong/Agent-Reach) |
+| `2026-12-28` | **Cindy v0.1.211** | 出门掏手机或发微信随时接管家里电脑接着干活的开源桌面智能体 | `Win/Mac + iOS/安卓接管 · 11.6k★ · Apache-2.0` | [GitHub 直达](https://github.com/makecindy/cindy) |
+| `2026-12-28` | **NX2Apple v1.5.6** | 免越狱免 JIT，把掌机游戏静态重编译成 iPhone / Mac 原生 Metal 满帧应用 | `iOS/macOS/Win交叉编译 · 11.0k★ · MIT` | [GitHub 直达](https://github.com/LNPANDY/NX2Apple) |
+| `2026-12-28` | **SolidCraft v0.75.0** | 免装十几个 G 商业工业软件，纯 Rust 免费商用参数化 3D CAD 建模神器 | `Win/Mac/Linux/Web · 23.1k★ · Apache-2.0` | [GitHub 直达](https://github.com/tangency-labs/solidcraft) |
 | `2026-12-27` | **Moltskin v1.0.20** | 免云端零月费，Chromium 159 底层硬隔离不限窗口的开源防关联指纹浏览器 | `Win/Mac · 989★ · MIT` | [GitHub 直达](https://github.com/yushui2022/Moltskin-Browser) |
 | `2026-12-27` | **ReimV v0.1.6** | 免买 Mac 免配 WSL，在 Windows 11 桌面直接弹出 120Hz 窗口跑 iPhone 16 系统 | `Win11 · 172★ · Apache-2.0` | [GitHub 直达](https://github.com/Kuddev/reimv) |
 | `2026-12-27` | **Easy MCP** | 编程工具额度跑空免干等，走官方接口把网页端闲置额度接回本地改代码 | `跨平台 · 118★ · MIT` | [GitHub 直达](https://github.com/mrkaylabs/easy-mcp) |
@@ -22,14 +28,29 @@
 
 ## 🗂️ 分类导航目录
 
-- [🖥️ 桌面效率与系统增强（1 款）](#-桌面效率与系统增强)
-- [🤖 AI 编程与本地智能体（1 款）](#-ai-编程与本地智能体)
+- [🖥️ 桌面效率与系统增强（2 款）](#-桌面效率与系统增强)
+- [🤖 AI 编程与本地智能体（4 款）](#-ai-编程与本地智能体)
 - [🌐 浏览器与防关联多开（1 款）](#-浏览器与防关联多开)
-- [📱 跨平台虚拟机与系统移植（2 款）](#-跨平台虚拟机与系统移植)
+- [📱 跨平台虚拟机与系统移植（3 款）](#-跨平台虚拟机与系统移植)
+- [🛠️ 开发者实用工具箱（1 款）](#-开发者实用工具箱)
 
 ---
 
 ## 🖥️ 桌面效率与系统增强
+
+### [SolidCraft v0.75.0](https://github.com/tangency-labs/solidcraft) — 免装十几个 G 商业工业软件，纯 Rust 免费商用参数化 3D CAD 建模神器
+
+`💻 平台：`Win / macOS / Linux / Web` ｜ ⭐ 星标：`23.1k` ｜ 📜 协议：`MIT / Apache-2.0``
+
+玩 3D 打印或做硬件画零件，商业 CAD 软件动辄一年大几千订阅费，个人用还得提防法务发函。这款在 GitHub 突破 2.3 万星的纯 Rust 参数化三维建模软件采用 MIT/Apache 双宽松协议，完全免费可商用：
+
+- **全平台秒开 + 网页免安装直跑：**原生支持 Windows、macOS 与 Linux，甚至打开浏览器就能直接拖拽草图建模，改一个尺寸参数整条特征历史自动重算
+- **工业级零件与装配全齐：**完整涵盖约束草图、拉伸旋转倒角、钣金展开、多零件干涉检查、2D 工程图纸导出 PDF 以及 STEP / STL 互导
+- **内置 MCP 智能体联动：**支持让 Claude Code 或本地大模型通过 MCP 接口直接读写参数、批量生成结构件
+
+> 💡 **上手避坑贴士：** 网页免安装版走 WebGPU 渲染，建议用新版 Chrome 或 Edge 打开（Safari 部分旧版本 WebGPU 会降级卡顿）；导入超大型多零件 STEP 装配体时建议直接下载桌面原生客户端，内存占用比网页版低一半以上。
+
+🔗 **原项目仓库**：<https://github.com/tangency-labs/solidcraft>
 
 ### [BatteryHub v3.1](https://github.com/ferloom/Wireless-Device-Battery-Monitor) — 免装几个 G 官方驱动全家桶，纯 Rust 无线鼠标/耳机/手柄任务栏电量与 DPI 管家
 
@@ -49,6 +70,48 @@
 ---
 
 ## 🤖 AI 编程与本地智能体
+
+### [LocalMaxxer v0.3.0](https://github.com/LocalMaxxer/LocalMaxxer) — 纯 Rust + Vulkan 固态流式直读，8GB 显卡 + 16GB 内存跑通七千亿满血大模型
+
+`💻 平台：`Windows / Linux (Vulkan)` ｜ ⭐ 星标：`381`（新锐飙升） ｜ 📜 协议：`MIT``
+
+刚放出 0.3 新版的黑科技本地推理引擎：底层全用纯 Rust + Vulkan 重写，彻底甩掉庞大的英伟达专属 CUDA 驱动依赖，连千元级二手老 A 卡或普通 8GB 甜点卡都能直接上阵跑超大参数模型：
+
+- **固态流式突破显存墙：**将 DeepSeek V4.1 Flash 的投机采样草稿模型从 8GB 狠砍到 2GB 常驻显存，其余权重边生成边从高速固态硬盘实时流式读取，日常写代码稳定 15~20 字/秒
+- **跨显卡零驱动折腾：**走通用 Vulkan 计算管线，N 卡、AMD 显卡与高配核显开箱通吃，自带本地桌面对话界面与 OpenAI 兼容接口
+- **极早期高潜力新秀：**MIT 协议完全开源免费，刚冒头 380+ 星正是抢先尝鲜期
+
+> 💡 **上手避坑贴士：** 翻了下仓库 Issues 报错区：① 模型文件**必须放在 PCIe 4.0/5.0 NVMe 固态硬盘**上（SATA 老固态或机械盘读取带宽不够会卡成幻灯片，且注意预留足够磁盘寿命）；② Linux + AMD 显卡用户跑满 100% GTT 显存若遇闪退，启动时手动加上显存池上限参数即可稳定跑在 20+ tok/s（macOS 版暂未提供）。
+
+🔗 **原项目仓库**：<https://github.com/LocalMaxxer/LocalMaxxer>
+
+### [Agent Reach v1.6.3](https://github.com/Panniantong/Agent-Reach) — 给本地编程智能体补齐小红书、B站、小宇宙与雪球等 14 大平台直读通道
+
+`💻 平台：`Windows / macOS / Linux` ｜ ⭐ 星标：`126k+` ｜ 📜 协议：`MIT``
+
+平时拿 Claude Code 或 Cursor 上网查资料，一遇到小红书评论、B站视频和小宇宙播客就彻底抓瞎。这款单日暴涨近两千星重回日榜第一的 MIT 开源连接器，直接给本机智能体打通了国内外主流内容平台：
+
+- **大白话直读音视频与社区：**装入智能体后免记命令，直接拉取 B站与 YouTube 完整字幕、转写小宇宙播客长音频、深读小红书笔记正文与高赞避坑评论
+- **覆盖求职财经与技术社区：**同时打通 V2EX 节点讨论、Reddit、GitHub Issues、雪球实时热帖与 BOSS 直聘岗位详情结构化提取
+- **纯本机只读零封号隐患：**严格限制为只读检索、绝不代发帖评论，登录态 Cookie 仅存本机硬盘不上传任何第三方云端
+
+> 💡 **上手避坑贴士：** 翻了下仓库 Issues 报错区：① 不要在无图形界面的纯命令行 Linux 云主机上跑首次扫码登录（弹窗拉不起来，先在本地电脑登录好再拷配置）；② 若本机装了最新 Playwright 1.65 导致内置 CloakBrowser 报错，面板里直接回退调用系统本机 Chrome 即可丝滑跑通。
+
+🔗 **原项目仓库**：<https://github.com/Panniantong/Agent-Reach>
+
+### [Cindy v0.1.211](https://github.com/makecindy/cindy) — 出门掏手机或发微信随时接管家里电脑接着干活的开源桌面智能体
+
+`💻 平台：`macOS / Windows + iOS / Android` ｜ ⭐ 星标：`11.6k` ｜ 📜 协议：`Apache-2.0``
+
+电脑上跑了一半的代码或文档任务，出门在外最怕卡在某个确认弹窗上干等。心动网络开源的这款桌面智能体已在 GitHub 攒下 1.16 万星，不用租云服务器就能把你自己的电脑变成全天候远程工作台：
+
+- **手机自带远程桌面随时接管：**装好 iOS 或安卓端就能在外接着跟家里主机对话、翻项目文件，遇到卡壳直接点开内置远程桌面操控整块电脑屏幕，也支持微信/飞书/钉钉发消息派活
+- **活干一半无缝换引擎接力：**直接复用你本机已订的 Claude Code、Codex 或 Pi，一个引擎额度耗尽可带完整上下文秒切另一个接着做
+- **宽松开源免折腾公网：**Apache-2.0 协议完全免费，无需自己搭内网穿透服务器即可手机配对直连
+
+> 💡 **上手避坑贴士：** 首次把电脑设为全天候待命工作台时，记得在系统电源设置里关掉「合盖/闲置自动休眠」（否则主机睡着后手机端会断连）；目前版本处于高频迭代期（v0.1.211-beta），桌面端与手机 App 务必保持同版本更新以免握手协议不匹配。
+
+🔗 **原项目仓库**：<https://github.com/makecindy/cindy>
 
 ### [Easy MCP](https://github.com/mrkaylabs/easy-mcp) — 编程工具额度跑空免干等，走官方接口把网页端闲置额度接回本地改代码
 
@@ -88,6 +151,20 @@
 
 ## 📱 跨平台虚拟机与系统移植
 
+### [NX2Apple v1.5.6](https://github.com/LNPANDY/NX2Apple) — 免越狱免 JIT，把掌机游戏静态重编译成 iPhone / Mac 原生 Metal 满帧应用
+
+`💻 平台：`Win / macOS 打包 -> iOS / macOS 运行` ｜ ⭐ 星标：`11.0k` ｜ 📜 协议：`MIT``
+
+在没越狱的 iPhone 上玩掌机大作，传统模拟器全卡在苹果封禁动态编译（JIT）和发热掉帧这两道坎上。这款已破 1.1 万星的开源工具直接把你导出的游戏代码静态改写并翻译着色器，打包成原生应用跑在苹果芯片与 Metal 接口上：
+
+- **只有 Windows 电脑也能打包：**全程图形界面免敲命令，没买 Mac 也能在普通 Windows 上直接交叉编译打出 iOS 安装包
+- **原生满速 + MetalFX 光流补帧：**内置 30 帧补 60 帧插帧、越过灵动岛的全屏画面拉伸，连手机线性马达震动与蓝牙手柄都做了原生映射
+- **局域网免数据线同步：**支持电脑启动器与手机端走局域网无线推送构建进度与存档数据
+
+> 💡 **上手避坑贴士：** 翻了下仓库 Issues 报错区，Windows 端请务必下载最新 v1.5.6+（旧版 v1.5.4 在部分游戏构建时会报编译中断），且存放游戏自制导出文件的目录路径不要含中文或特殊符号；首次编译大型 3D 游戏着色器耗时较长属正常现象。
+
+🔗 **原项目仓库**：<https://github.com/LNPANDY/NX2Apple>
+
 ### [ReimV v0.1.6](https://github.com/Kuddev/reimv) — 免买 Mac 免配 WSL，在 Windows 11 桌面直接弹出 120Hz 窗口跑 iPhone 16 系统
 
 `💻 平台：Windows 11 (x64) ｜ ⭐ 星标：172 ｜ 📜 协议：Apache-2.0`
@@ -115,6 +192,25 @@
 > 💡 **上手避坑贴士：** 这套内核按设计只吃原生 ARM64 安装包（下 VS Code 或 7-Zip 时记得选 ARM64 版，别下错传统 x86 版）；目前 0.1.0 首版在谷歌 Pixel 等原生系统上最稳，部分骁龙机型（Adreno 722/725）若遇 D3D 画面反色可先切软件渲染过渡。
 
 🔗 **原项目仓库**：<https://github.com/everettjf/PocketNT>
+
+
+---
+
+## 🛠️ 开发者实用工具箱
+
+### [unslop-anything v4.1.0](https://github.com/erkamyaman/unslop-anything) — 专治 AI 生成界面“浓浓塑料味”，24 分制逐屏体检与去套路重构技能包
+
+`💻 平台：`Claude Code / Codex / Cursor / Gemini CLI` ｜ ⭐ 星标：`5.3k` ｜ 📜 协议：`MIT``
+
+现在大模型写前端早不爱画紫渐变了，但搓出来的网页和 App 依然让人一眼闻出塑料生成味。这款冲过 5,300 星的开源技能包支持一键装进 Claude Code、Codex、Cursor、Gemini CLI 与 OpenCode：
+
+- **24 分制精准抓“AI 惯犯”：**逐屏体检并清理每行必塞的无意义呼吸小绿点、白卡片套三层细灰框、拿 Emoji 冒充图标以及把原生手机软件做成网页仪表盘等毛病
+- **按真实产品场景对号开方：**动手前先区分生产力工具、内容社区还是创意应用，绝不一刀切改成清汤寡水，且严格保留既有品牌色与组件逻辑
+- **零运行时依赖：**纯本地设计审计与重构指令集，不往项目里塞任何多余第三方 UI 库，老项目也能一键跑去塑料味巡检
+
+> 💡 **上手避坑贴士：** 对已经成型的老前端项目跑全局去塑料味重构前，建议先切一个独立 Git 分支并指定单页面试跑（因为它在清理多余嵌套卡片边框时会顺手收紧间距，锁死你现有的 Tailwind/CSS 变量文件能让改版最稳）。
+
+🔗 **原项目仓库**：<https://github.com/erkamyaman/unslop-anything>
 
 ---
 
