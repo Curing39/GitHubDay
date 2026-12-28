@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-11_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-28-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-19_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-29-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,14 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-28` | **OpenUltron v1.0.9** | 免費開源語音控機助手，動嘴替你點 Windows 滑鼠與滑 Android 手機螢幕 | `Win/Android · 5.7k★ · Apache-2.0` | [GitHub 直达](https://github.com/codeWithNitish01/OpenUltron) |
+| `2026-12-28` | **Agent WeChat v4.18.0** | 純 Rust 底層重寫的輕量開源微信桌面端與智能體介面（附主力號防封重要排雷） | `跨平台 Rust · 2.8k★ · MIT` | [GitHub 直达](https://github.com/thisnick/agent-wechat) |
+| `2026-12-28` | **Bento v1.4.0** | 檔案本身就是軟體，把整套簡報編輯器與變形動畫塞進單一 830KB 離線 HTML 檔 | `全平台離線單檔 · 5.8k★ · MIT` | [GitHub 直达](https://github.com/nyblnet/bento) |
+| `2026-12-28` | **HomeLab OS** | 單一 Go 程式給 OpenWrt 軟路由換上現代總控台，附時光機回放與防斷網自動回滾 | `OpenWrt · 1.0k★ · Go` | [GitHub 直达](https://github.com/imetn/homelab-os) |
+| `2026-12-28` | **Blood Browser v0.1.10** | 拋棄臃腫 Chromium 內核，單一 26MB 執行檔省 34 倍記憶體的極速無頭瀏覽器 | `Linux/macOS · 3.2k★ · MIT` | [GitHub 直达](https://github.com/context-dot-dev/blood-browser) |
+| `2026-12-28` | **Agent Sprite Forge v1.1.2** | 免配額外生圖 API 金鑰，一句話直出逐幀對齊 2D 像素精靈圖與單檔可玩網頁遊戲 | `全代理通用 · 9.3k★ · MIT` | [GitHub 直达](https://github.com/0x0funky/agent-sprite-forge) |
+| `2026-12-28` | **Everything (HeyPuter)** | 單一倉庫從零重寫 Photoshop / Premiere / Excel / CAD 等 52 款收費軟體的 MIT 免費平替全家桶 | `Web/跨平台 · 14.6k★ · MIT` | [GitHub 直达](https://github.com/HeyPuter/everything) |
+| `2026-12-28` | **dsh-TUI v0.22.1** | 帶動態像素鯨魚與滑鼠滾輪互動，一鍵秒切 Claude Code / Codex / DeepSeek 的終端機工作台 | `跨平台 · 9.8k★ · MIT` | [GitHub 直达](https://github.com/ccch1mneyyy/dsh-TUI) |
 | `2026-12-28` | **LocalMaxxer v0.3.0** | 纯 Rust + Vulkan 固态流式直读，8GB 显卡 + 16GB 内存跑通七千亿满血大模型 | `Win/Linux · N卡/老A卡通用 · 381★ · MIT` | [GitHub 直达](https://github.com/LocalMaxxer/LocalMaxxer) |
 | `2026-12-28` | **unslop-anything v4.1.0** | 专治 AI 生成界面“浓浓塑料味”，24 分制逐屏体检与去套路重构技能包 | `全编程代理通用 · 5.3k★ · MIT` | [GitHub 直达](https://github.com/erkamyaman/unslop-anything) |
 | `2026-12-28` | **Agent Reach v1.6.3** | 给本地编程智能体补齐小红书、B站、小宇宙与雪球等 14 大平台直读通道 | `跨平台 · 126k★ · MIT` | [GitHub 直达](https://github.com/Panniantong/Agent-Reach) |
@@ -19,24 +27,62 @@
 | `2026-12-28` | **NX2Apple v1.5.6** | 免越狱免 JIT，把掌机游戏静态重编译成 iPhone / Mac 原生 Metal 满帧应用 | `iOS/macOS/Win交叉编译 · 11.0k★ · MIT` | [GitHub 直达](https://github.com/LNPANDY/NX2Apple) |
 | `2026-12-28` | **SolidCraft v0.75.0** | 免装十几个 G 商业工业软件，纯 Rust 免费商用参数化 3D CAD 建模神器 | `Win/Mac/Linux/Web · 23.1k★ · Apache-2.0` | [GitHub 直达](https://github.com/tangency-labs/solidcraft) |
 | `2026-12-27` | **Moltskin v1.0.20** | 免云端零月费，Chromium 159 底层硬隔离不限窗口的开源防关联指纹浏览器 | `Win/Mac · 989★ · MIT` | [GitHub 直达](https://github.com/yushui2022/Moltskin-Browser) |
-| `2026-12-27` | **ReimV v0.1.6** | 免买 Mac 免配 WSL，在 Windows 11 桌面直接弹出 120Hz 窗口跑 iPhone 16 系统 | `Win11 · 172★ · Apache-2.0` | [GitHub 直达](https://github.com/Kuddev/reimv) |
-| `2026-12-27` | **Easy MCP** | 编程工具额度跑空免干等，走官方接口把网页端闲置额度接回本地改代码 | `跨平台 · 118★ · MIT` | [GitHub 直达](https://github.com/mrkaylabs/easy-mcp) |
-| `2026-12-27` | **PocketNT v0.1.0** | 免虚拟机、零转译免 Root，安卓手机原速直跑原生 Win11 桌面版 VS Code | `Android · 658★ · GPL-3.0` | [GitHub 直达](https://github.com/everettjf/PocketNT) |
-| `2026-12-27` | **BatteryHub v3.1** | 免装几个 G 官方驱动全家桶，纯 Rust 无线鼠标/耳机/手柄任务栏电量与 DPI 管家 | `Windows · 2.5k★` | [GitHub 直达](https://github.com/ferloom/Wireless-Device-Battery-Monitor) |
 
 ---
 
 ## 🗂️ 分类导航目录
 
-- [🖥️ 桌面效率与系统增强（2 款）](#-桌面效率与系统增强)
-- [🤖 AI 编程与本地智能体（4 款）](#-ai-编程与本地智能体)
-- [🌐 浏览器与防关联多开（1 款）](#-浏览器与防关联多开)
+- [🖥️ 桌面效率与系统增强（5 款）](#-桌面效率与系统增强)
+- [🤖 AI 编程与本地智能体（6 款）](#-ai-编程与本地智能体)
+- [🌐 浏览器与防关联多开（2 款）](#-浏览器与防关联多开)
 - [📱 跨平台虚拟机与系统移植（3 款）](#-跨平台虚拟机与系统移植)
-- [🛠️ 开发者实用工具箱（1 款）](#-开发者实用工具箱)
+- [🛠️ 开发者实用工具箱（3 款）](#-开发者实用工具箱)
 
 ---
 
 ## 🖥️ 桌面效率与系统增强
+
+### [Bento v1.4.0](https://github.com/nyblnet/bento) — 檔案本身就是軟體，把整套簡報編輯器與變形動畫塞進單一 830KB 離線 HTML 檔
+
+`💻 平台：`全平台任意瀏覽器離線直開（~830KB 單檔）` ｜ ⭐ 星標：`5.8k+` ｜ 📜 協議：`MIT``
+
+傳 PPT 簡報最煩對方電腦沒裝軟體導致字型排版全跑掉，或者甩個雲端連結還要逼人註冊登入。這款衝破 5,800 星的 MIT 開源專案換了個極妙的思路——把整套編輯器、跨頁平滑變形動畫引擎與放映器全塞進單一 830KB 的 HTML 檔案裡：
+
+- **斷網雙擊即開、原地寫回自身：**把單一 .bento.html 傳給任何人，對方免裝任何軟體、用瀏覽器點開就能全螢幕放映或直接改稿，按儲存直接把修改寫回同一個檔案
+- **原生支援繁體中文 + 電影級動畫：**自動偵測系統切換繁中介面，內建跨頁元素平滑變形（Morph）、LaTeX 數學公式、程式碼高亮、互動圖表與雙螢幕演講者備忘錄視圖
+- **AI 代理秒級直改原檔：**所有投影片排版皆以明文 JSON 結構躺在檔案頂部，直接把檔案丟給 Claude Code 或 Cursor 就能批次改字排版，不用拆複雜的二進位壓縮包
+
+> 💡 **上手避坑贴士：** 實測瀏覽器相容性提醒：① 想要按 Ctrl+S 直接「原地覆蓋儲存回原檔案」，請用 Chrome 或 Edge 開啟（支援 File System Access API）；若用 Safari 或 Firefox 編輯，按儲存時會改以「另存新檔」方式存進下載資料夾；② 若插入高畫質大圖，圖片會以 Base64 內嵌進單一 HTML 裡，建議先壓縮成 WebP 以免單檔體積暴增。
+
+🔗 **原项目仓库**：<https://github.com/nyblnet/bento>
+
+### [HomeLab OS](https://github.com/imetn/homelab-os) — 單一 Go 程式給 OpenWrt 軟路由換上現代總控台，附時光機回放與防斷網自動回滾
+
+`💻 平台：`OpenWrt (x86-64 / Linux 軟路由)` ｜ ⭐ 星標：`1,036`（Go 熱榜飆升） ｜ 📜 協議：`MIT-NC（個人免費）``
+
+折騰 OpenWrt 軟路由的人都懂，原生 LuCI 後台像二十年前的老表格，不小心改錯一行網口設定還會直接把全家斷網鎖在外面。這款剛衝上 Go 趨勢榜破千星的開源專案，只用單一執行檔就給家用閘道器換上了媲美 UniFi 的現代中英雙語總控台：
+
+- **全屋網路與時光機同屏看穿：**即時鋪開多網口功耗溫度、全屋 Wi-Fi 戶型訊號圖與拓撲，還能拖動「時光機」回放幾小時前是哪台設備突然吃滿頻寬，並內建 Docker、Samba 與硬碟健康管理
+- **細緻到單台設備的分流與排期：**深度整合 Mihomo 代理核心與 nftables，按設備與國家統計流量，一鍵給平板設每日配額、限速或每週斷網排期
+- **防鎖死自動回滾 + 救援埠：**修改網路設定前自動備份，逾時未確認由獨立守護行程秒級回滾舊設定，並常駐 :4443 獨立救援頁面與預設關閉的受控 MCP 介面
+
+> 💡 **上手避坑贴士：** 翻了下倉庫 Issues 報錯區與作者安裝提醒：① 原版預設是針對 x86-64 多網口 OpenWrt 主路由（PPPoE 撥號）編寫，目前尚不會自動盲猜 DHCP / 靜態 IP 旁路由的 WAN 口名——換硬體部署前請先將倉庫內建的 AI_ADAPTATION.md 丟給 Claude Code 或 Codex 自動對齊你機器的真實網口映射；② 採用個人與家庭免費的 MIT-NC 非商業協議（勿打包商用售賣）。
+
+🔗 **原项目仓库**：<https://github.com/imetn/homelab-os>
+
+### [Everything (HeyPuter)](https://github.com/HeyPuter/everything) — 單一倉庫從零重寫 Photoshop / Premiere / Excel / CAD 等 52 款收費軟體的 MIT 免費平替全家桶
+
+`💻 平台：`Web 免安裝直開 / Win / macOS / Linux 自託管` ｜ ⭐ 星標：`14.6k+`（單日 +1.4k） ｜ 📜 協議：`MIT``
+
+偶爾改張設計圖、剪支短片、看份工程圖或排個試算表，最煩每樣商業軟體都要裝十幾個 G 還按月扣訂閱費。這個單日暴漲 1,400 多星、衝破 1.46 萬星的開源專案，直接把市面上最常用的 52 款收費辦公與創意軟體從零重寫塞進了同一個倉庫：
+
+- **創意與工程全包辦：**內建對標 Photoshop 的圖層修圖台、對標 Premiere 的多軌影片剪輯器、多軌混音工作站、3D 建模與對標 AutoCAD 的工程製圖工具
+- **辦公協作一站配齊：**涵蓋相容 Excel 公式的試算表、文件與簡報排版、無限白板、PDF 編輯器、郵件日曆以及對標 Slack 的團隊通訊面板
+- **免安裝即開即用 + MIT 永久免費：**每款工具在倉庫表格裡都附帶免註冊網頁直開入口（Try it），也可拉回本機或內網獨立部署，零遙測零內購
+
+> 💡 **上手避坑贴士：** 翻了下倉庫 Issues 報錯區與啟動要求：① 若只想在自己電腦跑其中 1 款工具（不必整包全拉），記得本機 Node.js 必須升級到 22.12 以上（舊版 Node 18/20 跑 npm run dev 會報語法與依賴錯誤），並用 git sparse-checkout 只拉 src/[對應軟體名] 資料夾即可秒開；② 目前預設介面以英文為主（多國語系介面 Issue 正在推進中），但完整支援繁簡中文字型輸入與檔案匯出。
+
+🔗 **原项目仓库**：<https://github.com/HeyPuter/everything>
 
 ### [SolidCraft v0.75.0](https://github.com/tangency-labs/solidcraft) — 免装十几个 G 商业工业软件，纯 Rust 免费商用参数化 3D CAD 建模神器
 
@@ -70,6 +116,34 @@
 ---
 
 ## 🤖 AI 编程与本地智能体
+
+### [OpenUltron v1.0.9](https://github.com/codeWithNitish01/OpenUltron) — 免費開源語音控機助手，動嘴替你點 Windows 滑鼠與滑 Android 手機螢幕
+
+`💻 平台：`Windows 10/11 + Android APK` ｜ ⭐ 星標：`5.7k+` ｜ 📜 協議：`Apache-2.0``
+
+眼饞 OpenAI 動嘴就能替你操作電腦的 Skydive，卻捨不得開高價 Pro 訂閱？這款在 GitHub 衝破 5,700 星的 Apache-2.0 開源專案直接把這套語音領航體驗免費搬上 Windows 電腦與 Android 手機，零月費免註冊：
+
+- **領航模式（Pilot）跨端自動點擊：**喊一聲切換領航模式，AI 游標就會替你在 Windows 桌面點按鈕、算數字或切視窗；Android 端也剛放出 v1.0.9 測試 APK，支援自動滑動與點擊操作
+- **不錄整塊螢幕的隱私設計：**平時只讀取介面按鈕的純文字元件名稱，遇到無名圖示才單截該視窗，大幅減少桌面畫面外傳
+- **敏感動作前主動停下確認：**執行發送留言、送出表單等關鍵動作前，會自動停下口頭問你「Yes 或 No」才放行，防誤觸更安心
+
+> 💡 **上手避坑贴士：** 翻了下倉庫 Issues 報錯區：① 剛裝好 Android 端 APK（v1.0.9-test）若跳出「None of my AIs are answering right now」，多半是電腦端主服務未開或 Windows 防火牆擋住了區網配對埠，先確認手機與電腦連同一組 Wi-Fi 並放行連接埠即可正常對話；② Windows 端目前尚無一鍵 .exe 安裝檔，初次使用需依文件跑環境初始化腳本。
+
+🔗 **原项目仓库**：<https://github.com/codeWithNitish01/OpenUltron>
+
+### [Agent WeChat v4.18.0](https://github.com/thisnick/agent-wechat) — 純 Rust 底層重寫的輕量開源微信桌面端與智能體介面（附主力號防封重要排雷）
+
+`💻 平台：`macOS / Windows / Linux (Rust)` ｜ ⭐ 星標：`2.8k+`（單日暴漲千星） ｜ 📜 協議：`MIT``
+
+單日暴漲上千星衝上熱榜前列的開源桌面客戶端：徹底甩開臃腫的官方安裝包，也不用容易失效的模擬點擊或記憶體注入，直接以純 Rust 實作底層通訊協定並打通本地 AI 代理：
+
+- **桌面端 + CLI + 本地 API 一套配齊：**同時提供乾淨極簡的原生桌面視窗、命令列工具、本機服務介面與 OpenClaw 智能體外掛
+- **全場景訊息流直通代理：**從日常群聊、朋友圈、影片號、超長語音播放到公眾號文章一鍵轉純文字全部打通，方便本地大模型做摘要與檢索
+- **純本機執行零第三方中轉：**MIT 協議開源，通訊與金鑰皆由本機 Rust 核心直連處理
+
+> 💡 **上手避坑贴士：** ⚠️ 必看高危風控排雷：翻了下倉庫 Issues 報錯區，昨晚剛爆發一波集中限制電腦端掃碼登入的回報（舊版 4.15/4.16 因多處硬編碼協定指紋與忽略反作弊探針被官方偵測，連測試 AI 自動接聽語音通話也會觸發限制）！**絕對禁止拿個人主力大號裸登！**想研究純 Rust 通訊架構或測試作者剛緊急發佈的 v4.18.0，務必只用完全閒置的測試小號跑，且暫勿開啟自動語音接聽功能。
+
+🔗 **原项目仓库**：<https://github.com/thisnick/agent-wechat>
 
 ### [LocalMaxxer v0.3.0](https://github.com/LocalMaxxer/LocalMaxxer) — 纯 Rust + Vulkan 固态流式直读，8GB 显卡 + 16GB 内存跑通七千亿满血大模型
 
@@ -131,6 +205,20 @@
 ---
 
 ## 🌐 浏览器与防关联多开
+
+### [Blood Browser v0.1.10](https://github.com/context-dot-dev/blood-browser) — 拋棄臃腫 Chromium 內核，單一 26MB 執行檔省 34 倍記憶體的極速無頭瀏覽器
+
+`💻 平台：`Linux / macOS（Win 走 WSL2）` ｜ ⭐ 星標：`3.2k+` ｜ 📜 協議：`MIT``
+
+給本地 AI 代理掛無頭瀏覽器並行抓網頁，最痛苦的就是開幾個分頁就把好幾 GB 記憶體直接撐爆。Context 團隊從零手寫的這款 3,200+ 星 MIT 開源瀏覽器，把網頁解析、自研腳本引擎、截圖渲染與 MCP 服務全塞進單一 26MB 執行檔：
+
+- **記憶體直降 34 倍 + 20 毫秒冷啟動：**官方實測連續抓取 933 個動態網頁，無頭 Chromium 要吃掉 1,011MB 記憶體、耗時 14.5 秒，而它全程僅佔 29MB、3.8 秒跑完
+- **無縫相容現有自動化腳本：**原生實作 CDP 協定，現成的 Playwright、Puppeteer 與 Selenium 程式碼免重寫直接連上就能跑
+- **內建 MCP 代理直連：**單一執行檔自帶智能體擷取與快速截圖服務，小記憶體 VPS 雲端主機也能輕鬆開幾十路並行檢索
+
+> 💡 **上手避坑贴士：** 翻了下官方文件與系統限制：① 目前官方預編譯單檔僅原生支援 Linux 與 macOS，Windows 開發者請丟進 WSL2 或 Docker 容器內執行；② 它的極速優勢主要體現在資訊類與常規動態網頁，若遇到重度 WebGL 3D 或超大型複雜 WebAssembly 單頁應用，建議腳本保留回退標準 Chromium 的兜底分支最穩。
+
+🔗 **原项目仓库**：<https://github.com/context-dot-dev/blood-browser>
 
 ### [Moltskin v1.0.20](https://github.com/yushui2022/Moltskin-Browser) — 免云端零月费，Chromium 159 底层硬隔离不限窗口的开源防关联指纹浏览器
 
@@ -197,6 +285,34 @@
 ---
 
 ## 🛠️ 开发者实用工具箱
+
+### [Agent Sprite Forge v1.1.2](https://github.com/0x0funky/agent-sprite-forge) — 免配額外生圖 API 金鑰，一句話直出逐幀對齊 2D 像素精靈圖與單檔可玩網頁遊戲
+
+`💻 平台：`Claude Code / Codex / Grok / Antigravity` ｜ ⭐ 星標：`9.3k+` ｜ 📜 協議：`MIT``
+
+讓寫程式代理搓網頁小遊戲，程式碼幾分鐘就跑通了，唯獨美術全是辣眼睛的色塊火柴人。這款衝上 GitHub 熱榜第二、突破 9,300 星的 MIT 開源技能包把這塊短板徹底補齊了：
+
+- **零額外 API 金鑰開銷：**只要電腦上登著現成的 Claude Code、Codex、Grok 或 Antigravity 訂閱帳號，開口描述招式動作就能直接出圖
+- **逐幀對齊完整遊戲資產：**一口氣生成八方向行走像素角色、攻擊連招 Sprite Sheet、支援受光與破壞效果的 32 角度場景道具
+- **一鍵封裝單檔可玩遊戲：**自動把角色動畫連同帶風吹草動、動態景深燈光的地圖打包成單一 HTML 網頁遊戲直接開玩
+
+> 💡 **上手避坑贴士：** 翻了下倉庫 Issues 報錯區：① 若發現導出的透明背景邊緣偶爾殘留一圈淡紫色毛邊，是因為底層走洋紅色（#FF00FF）去背——提示詞裡明確指定「硬邊像素風（hard-edged pixel art，禁柔光抗鋸齒）」即可 100% 乾淨去背；② 跑多動作連招切圖時，子動作畫布尺寸記得保持大於或等於主角色基準幀，避免觸發 pixel_look.py 裁切越界報錯。
+
+🔗 **原项目仓库**：<https://github.com/0x0funky/agent-sprite-forge>
+
+### [dsh-TUI v0.22.1](https://github.com/ccch1mneyyy/dsh-TUI) — 帶動態像素鯨魚與滑鼠滾輪互動，一鍵秒切 Claude Code / Codex / DeepSeek 的終端機工作台
+
+`💻 平台：`Windows / macOS / Linux` ｜ ⭐ 星標：`9.8k+` ｜ 📜 協議：`MIT``
+
+同時用好幾家終端機寫程式代理的人，最煩每天在幾個黑框視窗之間來回切快捷鍵和翻歷史對話。這款衝上 9,800 星的 MIT 開源終端機介面把枯燥的純文字指令列改造成了支援完整滑鼠點擊滾輪的可視化工作台：
+
+- **一行指令秒切三大內核：**在同一套終端機面板裡無縫切換 DeepSeek、Claude Code 與 Codex 後端，各自配有專屬配色主題與動態像素看板角色
+- **多代理並行任務側欄：**右側即時展開 reviewer / tester / scribe 子代理執行狀態與程式碼紅綠對比差異，滑鼠游標點一下即可一鍵複製修改片段
+- **底部即時成本與快取儀表：**底欄隨時監控當前每秒生成字數（tok/s）、上下文佔用比例、快取命中率與單輪即時花費
+
+> 💡 **上手避坑贴士：** Windows 傳統舊版 cmd.exe 不支援 24-bit 真彩與像素字塊渲染，開啟會破圖或滑鼠點擊失效——在 Windows 上請務必使用 Windows Terminal 或 WezTerm（macOS 推薦 Ghostty / iTerm2），並把字型設為任一款 Nerd Font 即可完美呈現像素動畫與滑鼠滾輪互動。
+
+🔗 **原项目仓库**：<https://github.com/ccch1mneyyy/dsh-TUI>
 
 ### [unslop-anything v4.1.0](https://github.com/erkamyaman/unslop-anything) — 专治 AI 生成界面“浓浓塑料味”，24 分制逐屏体检与去套路重构技能包
 
