@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-19_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-29-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-27_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-30-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,14 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-29` | **書童 Pagekin v1.6.0** | 本機優先、作者主導的開源 AI 長篇小說寫作工作台，內建按章人物狀態時間線、伏筆到期提醒與逐段差異改稿 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/EthanYoQ/Pagekin) |
+| `2026-12-29` | **raea v2.0.0-rc1** | 讓 AI 用 React／TypeScript 寫出影片、動態圖形、3D 與遊戲並直接在本機 GPU 渲染與標註回修的跨平台開源引擎 | `macOS / Windows / Linux` | [GitHub 直达](https://github.com/shinyobjectz/raea) |
+| `2026-12-29` | **easy-stock v2.0.3** | 專為港股、A 股與 ETF 打造的本機桌面 AI 投研工具，內建財報估值排雷、持倉四維體檢與多平台復盤共識歸檔 | `macOS / Windows` | [GitHub 直达](https://github.com/jundizhou/easy-stock) |
+| `2026-12-29` | **TinyASR (Telegram 官方開源)** | Telegram 官方開源的純 Rust 端側 INT4 語音辨識引擎，僅 34MB 支援 75 語種離線 120 倍即時轉錄並可在瀏覽器 WebAssembly 免裝直跑 | `Android / iOS / Windows / macOS / Linux / Web` | [GitHub 直达](https://github.com/dkaraush/tinyasr) |
+| `2026-12-29` | **Netcatty v2.0** | 純 Rust + GPUI 重寫的跨平台開源 AI 智慧 SSH／SFTP 終端機工作區（內建 Catty AI 運維代理與 WebDAV/S3 同步） | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/binaricat/Netcatty) |
+| `2026-12-29` | **Droidmony v0.1.0** | 免 Root、免虛擬機，直接在一般 Android 手機原速執行華為鴻蒙 HarmonyOS 7（支援手機與 MateBook 桌面雙容器）的開源相容層 | `Android` | [GitHub 直达](https://github.com/NarYuki/Droidmony) |
+| `2026-12-29` | **Tinydroid v0.11.4** | 免開虛擬機，只吃 6MB～25MB 記憶體在 Windows / Linux / 瀏覽器直接執行 Android 11 APK 的極致輕量相容層 | `Windows / Linux / WebAssembly` | [GitHub 直达](https://github.com/zhinea/tinydroid) |
+| `2026-12-29` | **Nobody** | 零貼圖零 3D 掃描，純靠 1.7 萬行 WebGPU 程式碼塞進 3.3MB 網頁即時渲染可互動人臉 | `WebGPU 3.3MB · 591★ · MIT` | [GitHub 直达](https://github.com/EddizEge/nobody) |
 | `2026-12-28` | **OpenUltron v1.0.9** | 免費開源語音控機助手，動嘴替你點 Windows 滑鼠與滑 Android 手機螢幕 | `Win/Android · 5.7k★ · Apache-2.0` | [GitHub 直达](https://github.com/codeWithNitish01/OpenUltron) |
 | `2026-12-28` | **Agent WeChat v4.18.0** | 純 Rust 底層重寫的輕量開源微信桌面端與智能體介面（附主力號防封重要排雷） | `跨平台 Rust · 2.8k★ · MIT` | [GitHub 直达](https://github.com/thisnick/agent-wechat) |
 | `2026-12-28` | **Bento v1.4.0** | 檔案本身就是軟體，把整套簡報編輯器與變形動畫塞進單一 830KB 離線 HTML 檔 | `全平台離線單檔 · 5.8k★ · MIT` | [GitHub 直达](https://github.com/nyblnet/bento) |
@@ -19,28 +27,34 @@
 | `2026-12-28` | **Blood Browser v0.1.10** | 拋棄臃腫 Chromium 內核，單一 26MB 執行檔省 34 倍記憶體的極速無頭瀏覽器 | `Linux/macOS · 3.2k★ · MIT` | [GitHub 直达](https://github.com/context-dot-dev/blood-browser) |
 | `2026-12-28` | **Agent Sprite Forge v1.1.2** | 免配額外生圖 API 金鑰，一句話直出逐幀對齊 2D 像素精靈圖與單檔可玩網頁遊戲 | `全代理通用 · 9.3k★ · MIT` | [GitHub 直达](https://github.com/0x0funky/agent-sprite-forge) |
 | `2026-12-28` | **Everything (HeyPuter)** | 單一倉庫從零重寫 Photoshop / Premiere / Excel / CAD 等 52 款收費軟體的 MIT 免費平替全家桶 | `Web/跨平台 · 14.6k★ · MIT` | [GitHub 直达](https://github.com/HeyPuter/everything) |
-| `2026-12-28` | **dsh-TUI v0.22.1** | 帶動態像素鯨魚與滑鼠滾輪互動，一鍵秒切 Claude Code / Codex / DeepSeek 的終端機工作台 | `跨平台 · 9.8k★ · MIT` | [GitHub 直达](https://github.com/ccch1mneyyy/dsh-TUI) |
-| `2026-12-28` | **LocalMaxxer v0.3.0** | 纯 Rust + Vulkan 固态流式直读，8GB 显卡 + 16GB 内存跑通七千亿满血大模型 | `Win/Linux · N卡/老A卡通用 · 381★ · MIT` | [GitHub 直达](https://github.com/LocalMaxxer/LocalMaxxer) |
-| `2026-12-28` | **unslop-anything v4.1.0** | 专治 AI 生成界面“浓浓塑料味”，24 分制逐屏体检与去套路重构技能包 | `全编程代理通用 · 5.3k★ · MIT` | [GitHub 直达](https://github.com/erkamyaman/unslop-anything) |
-| `2026-12-28` | **Agent Reach v1.6.3** | 给本地编程智能体补齐小红书、B站、小宇宙与雪球等 14 大平台直读通道 | `跨平台 · 126k★ · MIT` | [GitHub 直达](https://github.com/Panniantong/Agent-Reach) |
-| `2026-12-28` | **Cindy v0.1.211** | 出门掏手机或发微信随时接管家里电脑接着干活的开源桌面智能体 | `Win/Mac + iOS/安卓接管 · 11.6k★ · Apache-2.0` | [GitHub 直达](https://github.com/makecindy/cindy) |
-| `2026-12-28` | **NX2Apple v1.5.6** | 免越狱免 JIT，把掌机游戏静态重编译成 iPhone / Mac 原生 Metal 满帧应用 | `iOS/macOS/Win交叉编译 · 11.0k★ · MIT` | [GitHub 直达](https://github.com/LNPANDY/NX2Apple) |
-| `2026-12-28` | **SolidCraft v0.75.0** | 免装十几个 G 商业工业软件，纯 Rust 免费商用参数化 3D CAD 建模神器 | `Win/Mac/Linux/Web · 23.1k★ · Apache-2.0` | [GitHub 直达](https://github.com/tangency-labs/solidcraft) |
-| `2026-12-27` | **Moltskin v1.0.20** | 免云端零月费，Chromium 159 底层硬隔离不限窗口的开源防关联指纹浏览器 | `Win/Mac · 989★ · MIT` | [GitHub 直达](https://github.com/yushui2022/Moltskin-Browser) |
 
 ---
 
 ## 🗂️ 分类导航目录
 
-- [🖥️ 桌面效率与系统增强（5 款）](#-桌面效率与系统增强)
-- [🤖 AI 编程与本地智能体（6 款）](#-ai-编程与本地智能体)
+- [🖥️ 桌面效率与系统增强（6 款）](#-桌面效率与系统增强)
+- [🤖 AI 编程与本地智能体（9 款）](#-ai-编程与本地智能体)
 - [🌐 浏览器与防关联多开（2 款）](#-浏览器与防关联多开)
-- [📱 跨平台虚拟机与系统移植（3 款）](#-跨平台虚拟机与系统移植)
-- [🛠️ 开发者实用工具箱（3 款）](#-开发者实用工具箱)
+- [📱 跨平台虚拟机与系统移植（5 款）](#-跨平台虚拟机与系统移植)
+- [🛠️ 开发者实用工具箱（5 款）](#-开发者实用工具箱)
 
 ---
 
 ## 🖥️ 桌面效率与系统增强
+
+### [書童 Pagekin v1.6.0](https://github.com/EthanYoQ/Pagekin) — 本機優先、作者主導的開源 AI 長篇小說寫作工作台，內建按章人物狀態時間線、伏筆到期提醒與逐段差異改稿
+
+`💻 平台：Windows / macOS / Linux ｜ ⭐ 星標：3.9k ｜ 📜 協議：GPL-3.0`
+
+用一般聊天機器人寫長篇小說，寫過十幾章就開始忘設定、亂改前文。這款狂飆 3,900+ 星的跨平台開源桌面軟體主打「作者主導、狀態追蹤」，稿件全存在本機硬碟：
+
+- **人物狀態時間線＋伏筆到期提醒**：按章節追蹤角色狀態、持有道具與關係變化，每章按需組裝上下文且伏筆到期主動提醒，不再靠一條超長對話硬撐
+- **逐段差異對比，絕不亂蓋原稿**：依「設定 → 架構 → 藍圖 → 正文」推進，AI 起草與潤稿均採逐段比對，由作者拍板留哪一版
+- **本機 SQLite 儲存＋自選模型**：支援接入 DeepSeek、OpenAI、Gemini、Anthropic，或透過 Ollama 全離線本地執行，Windows 亦支援 winget 一鍵安裝
+
+> 💡 **上手避坑贴士：** 翻了倉庫 v1.6.0 最新 Issues 報錯區：① 新版對思考模型的「回答前思考上限」偏嚴，續寫或複查長章節若接推理模型易觸發 REASONING_LIMIT 中斷（建議先切回標準對話模型）；② 匯入舊稿時暫不辨識「序章／第 0 章」會誤報重複第 1 章，匯入前先把序章改編號即可避開。
+
+🔗 **原项目仓库**：<https://github.com/EthanYoQ/Pagekin>
 
 ### [Bento v1.4.0](https://github.com/nyblnet/bento) — 檔案本身就是軟體，把整套簡報編輯器與變形動畫塞進單一 830KB 離線 HTML 檔
 
@@ -116,6 +130,48 @@
 ---
 
 ## 🤖 AI 编程与本地智能体
+
+### [raea v2.0.0-rc1](https://github.com/shinyobjectz/raea) — 讓 AI 用 React／TypeScript 寫出影片、動態圖形、3D 與遊戲並直接在本機 GPU 渲染與標註回修的跨平台開源引擎
+
+`💻 平台：macOS / Windows / Linux ｜ ⭐ 星標：7.1k ｜ 📜 協議：FSL-1.1-ALv2（個人免費）`
+
+讓 AI 做動態影片或 3D 小遊戲，以前總得在程式碼跟預覽工具間來回切換。這款狂飆 7,100+ 星的跨平台工作台把對話、React／TypeScript 生成與本機 GPU 算圖合而為一：
+
+- **用 AI 最拿手的程式語法出片**：把影片、動態圖形、3D 場景與小遊戲全部寫成 React／TypeScript 並由本機 GPU 直接渲染，支援接 Claude、ChatGPT、Kimi 或本地模型
+- **時間軸拖拉＋畫格標註回修**：算好的畫面直接進入時間軸，在畫格上點選標註要改哪裡，一鍵回傳給 AI 精準迭代出下一版
+- **內建 /goal 自主迴圈＋全平台桌面包**：支援讓代理自動反覆檢視修正成品，提供 macOS（Apple Silicon）、Windows 與 Linux 原生桌面客戶端
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 與官方說明：專案目前處於高頻實驗階段，Windows 與 Linux 版邊緣狀況較多（macOS 支援自動更新相對最穩）；另近期 CLI 執行 raea render 偶發找不到 react 套件報錯（確保專案依賴完整即可），且授權為 FSL-1.1-ALv2（個人與企業內部免費，不可直接打包成競品雲端 SaaS 售賣）。
+
+🔗 **原项目仓库**：<https://github.com/shinyobjectz/raea>
+
+### [easy-stock v2.0.3](https://github.com/jundizhou/easy-stock) — 專為港股、A 股與 ETF 打造的本機桌面 AI 投研工具，內建財報估值排雷、持倉四維體檢與多平台復盤共識歸檔
+
+`💻 平台：macOS / Windows ｜ ⭐ 星標：2.2k ｜ 📜 協議：非商用開源（個人免費）`
+
+看盤做功課最怕資料散落各家行情軟體與財報公告，直接貼給大模型又常胡謅數字。這款衝破 2,200 星的本機桌面工具先把客觀指標算清楚，再交給 AI 交叉核驗，每條結論都能點回原文與財報出處：
+
+- **個股估值排雷＋四檔深度研究**：自動抓取多期財報與 F10 毛利率，依公司類型切換估值框架並標出存貨與現金流背離風險（「量化速覽」免調大模型）
+- **持倉四維體檢與調倉模擬**：支援港股／A 股／ETF 混合配置，依持倉邏輯、集中度與風控打分並對比調倉前後差異，純研究參考絕不自動下單
+- **多平台復盤歸檔＋定時推送**：自動彙整追蹤觀點提煉「每日共識與分歧」，可按交易日定時巡檢並把完整簡報推送至飛書或釘釘
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：盤中自動巡查預設 6 分鐘逾時，若接本地慢速推理模型容易在輸出中途超時失敗（建議改搭高吞吐 API 模型）；目前僅提供 macOS／Windows 桌面安裝包、暫無官方 Docker 版，且採非商用授權，僅供個人研究自用。
+
+🔗 **原项目仓库**：<https://github.com/jundizhou/easy-stock>
+
+### [TinyASR (Telegram 官方開源)](https://github.com/dkaraush/tinyasr) — Telegram 官方開源的純 Rust 端側 INT4 語音辨識引擎，僅 34MB 支援 75 語種離線 120 倍即時轉錄並可在瀏覽器 WebAssembly 免裝直跑
+
+`💻 平台：Android / iOS / 桌機 / WebAssembly ｜ ⭐ 星標：4.0k ｜ 📜 協議：GPL-3.0`
+
+以前做離線語音轉文字，光是載入 Whisper Large v3 就得拖 3GB 模型還吃滿顯卡。Telegram 官方把自家純 Rust 端側語音引擎與 INT4 量化模型全套開源，迅速衝破 4,000 星：
+
+- **34MB 體積越級打贏 3GB Whisper**：每組語言包僅 30～38 MiB（記憶體約 46 MB），支援中文與粵語等 75 語種，官方實測錯誤率直接勝過 Whisper Large v3 與 Turbo
+- **全平台極速離線＋瀏覽器免裝直跑**：Apple Silicon 實測 120× 即時速度、手機 39×、Chrome WebAssembly 也能跑出 60×，純 Rust 零依賴
+- **自帶標點、詞級時間軸與自動分段**：內建 Silero VAD 靜音過濾、78 語種偵測（4MB）與 700KB 自動分段模型，串流邊說邊出字並支援二次校正
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：目前即時串流在句子定稿後偶爾會漏掉下一句開頭第一個字，且部分小語種在尾段靜音結束時偶發多出客套話幻覺，建議搭配內建 Silero VAD 截斷靜音並啟用二階段全文校正；另專案採 GPL-3.0 授權，閉源商業軟體整合前需留意條款。
+
+🔗 **原项目仓库**：<https://github.com/dkaraush/tinyasr>
 
 ### [OpenUltron v1.0.9](https://github.com/codeWithNitish01/OpenUltron) — 免費開源語音控機助手，動嘴替你點 Windows 滑鼠與滑 Android 手機螢幕
 
@@ -239,6 +295,34 @@
 
 ## 📱 跨平台虚拟机与系统移植
 
+### [Droidmony v0.1.0](https://github.com/NarYuki/Droidmony) — 免 Root、免虛擬機，直接在一般 Android 手機原速執行華為鴻蒙 HarmonyOS 7（支援手機與 MateBook 桌面雙容器）的開源相容層
+
+`💻 平台：Android（高通驍龍為主／部分天璣） ｜ ⭐ 星標：502 ｜ 📜 協議：AGPL-3.0`
+
+想體驗鴻蒙系統或雙系統分身，以前非得買一台華為真機。這款剛開源就衝破 500 星的硬核專案直接寫了一套相容層，讓鴻蒙 7 的進程以一般 Linux 程式直接在手機處理器上原速裸跑，連 MateBook Pro 桌面版都能塞進同一支手機：
+
+- **原生 GPU 渲染＋120Hz 高刷**：透過 Mesa Turnip（高通 Adreno）與 PanVK（天璣 Mali）驅動直通手機 GPU，支援毛玻璃特效、WebGL，並接管揚聲器、麥克風與相機
+- **多容器切換＋自動簽章裝 .hap**：可同時保留 Pura 70 Pro+ 手機版與 MateBook Pro 桌面版多個獨立容器，支援未簽章 .hap 安裝包在手機上自動簽章側載
+- **三指下滑工具列＋深度客製**：三指下滑即可叫出螢幕電腦鍵盤、效能監控與電源選單，還可修改機型序號、開啟 Root Shell 或進入官方 Recovery
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：高通驍龍（Adreno）支援最穩，聯發科天璣仍在實驗中（舊款 Mali G57/G68/G77/G78 與三星 Xclipse 無法執行，部分中階機可能無桌布或介面破圖）；此外因缺真機憑證，華為應用市場暫無法直接下載（需自行找 .hap 側載），也不支援在鴻蒙 4.2 上套娃啟動，通話簡訊、藍牙、NFC 與定位目前仍未打通。
+
+🔗 **原项目仓库**：<https://github.com/NarYuki/Droidmony>
+
+### [Tinydroid v0.11.4](https://github.com/zhinea/tinydroid) — 免開虛擬機，只吃 6MB～25MB 記憶體在 Windows / Linux / 瀏覽器直接執行 Android 11 APK 的極致輕量相容層
+
+`💻 平台：Windows / Linux / WebAssembly ｜ ⭐ 星標：688 ｜ 📜 協議：個人免費（商用需授權）`
+
+在電腦上測 APK 或跑 Android 工具，開官方模擬器動輒吃掉近 3GB 記憶體還得進 BIOS 開虛擬化。這款衝近 700 星的純 Rust 專案參考 Wine 思路，不模擬整支手機也不啟動系統核心，把 Android 11 壓縮進單一程式：
+
+- **記憶體暴省 99%**：實測同款筆記 App 在 Android Studio 吃 2,962 MB，在 Tinydroid 最低僅 6 MB（84 款開源 App 平均 25 MB），硬碟體積從 3.2 GB 縮至 120 MB
+- **免開虛擬化、拖進去就跑**：內建自研 DEX 虛擬機與動態 ARM64 轉譯，Windows 雙擊打開後直接拖入 APK 即可使用，另支援 Linux 與瀏覽器 WebAssembly
+- **開發者無縫接軌 ADB**：支援 `adb connect localhost:5555`，Android Studio、Flutter、React Native 皆可直接安裝除錯與看 logcat
+
+> 💡 **上手避坑贴士：** 扒了倉庫最熱 Issues 報錯區：因執行檔未簽章且含動態 JIT，Windows 解壓縮 ZIP 容易觸發 Defender 誤報（官方附有 VirusTotal 與自行編譯指引，加入信任資料夾即可）；目前僅支援 Windows／Linux（macOS 排期中），大型 3D 手遊較易閃退且硬性限制單機單開 1 台裝置。
+
+🔗 **原项目仓库**：<https://github.com/zhinea/tinydroid>
+
 ### [NX2Apple v1.5.6](https://github.com/LNPANDY/NX2Apple) — 免越狱免 JIT，把掌机游戏静态重编译成 iPhone / Mac 原生 Metal 满帧应用
 
 `💻 平台：`Win / macOS 打包 -> iOS / macOS 运行` ｜ ⭐ 星标：`11.0k` ｜ 📜 协议：`MIT``
@@ -285,6 +369,34 @@
 ---
 
 ## 🛠️ 开发者实用工具箱
+
+### [Netcatty v2.0](https://github.com/binaricat/Netcatty) — 純 Rust + GPUI 重寫的跨平台開源 AI 智慧 SSH／SFTP 終端機工作區（內建 Catty AI 運維代理與 WebDAV/S3 同步）
+
+`💻 平台：Windows / macOS / Linux ｜ ⭐ 星標：8.2k ｜ 📜 協議：GPL-3.0`
+
+嫌 Termius 按月訂閱太貴、老牌終端機外殼又卡又吃記憶體？這款狂掃 8,200+ 星的跨平台開源 SSH 工作區剛在 2.0 候選版改用 Rust + GPUI（Zed 同款 GPU 加速引擎）重寫，把流暢度、顏值與 AI 運維一次拉滿：
+
+- **內建 Catty AI 運維代理**：右側對話框可直接讓 AI 自動檢查主機負載、查 Docker 容器狀態與排錯日誌，支援單機與多機協作
+- **分屏終端機＋SFTP 檔案管理合一**：支援多窗格分割終端機、主機群組金鑰庫（Vault）視圖切換，側欄直連 SFTP 拖曳傳檔
+- **WebDAV／S3 同步＋繁體中文介面**：原生支援 Windows／macOS／Linux，主機與金鑰可透過自有雲端加密同步，開源免綁月費
+
+> 💡 **上手避坑贴士：** 查了倉庫置頂公告與最新發行說明：純 Rust + GPUI 的 v2.0.1-rc.3 屬預覽候選版，不會透過自動更新推送（正式通道仍停在 v1.2.4），需手動到 Releases 下載且建議先備份舊版 Vault 金鑰庫；另官方提醒外掛系統（Database／Monitor）尚在不穩定測試階段，正式伺服器建議先關閉外掛使用核心 SSH／SFTP。
+
+🔗 **原项目仓库**：<https://github.com/binaricat/Netcatty>
+
+### [Nobody](https://github.com/EddizEge/nobody) — 零貼圖零 3D 掃描，純靠 1.7 萬行 WebGPU 程式碼塞進 3.3MB 網頁即時渲染可互動人臉
+
+`💻 平台：`WebGPU 現代瀏覽器（單檔 3.3MB）` ｜ ⭐ 星標：`591`（開源飆升） ｜ 📜 協議：`MIT``
+
+沒用一張圖片貼圖、沒掃描真人、零音訊檔也沒引任何第三方圖形庫——開發者純靠 TypeScript、WebGPU 與 Web Audio 寫出 1.7 萬行程式碼，打包成單一 3.3MB HTML 網頁就在瀏覽器裡即時算出一顆逼真到長毛孔的人頭：
+
+- **按血液與黑色素算真實光影：**16.5 萬個頂點即時細分，每吋皮膚依黑色素、含血量與血氧在 31 個光譜波長即時渲染，連手電筒從耳後照過去耳廓都會透出微紅血色
+- **從 8 歲拖到 90 歲還能捏臉潑水：**拖動拉桿就能即時看同張臉從孩童老成 90 歲，還能直接滑鼠揪臉皮、潑水、開吹風機吹頭髮或下雪即時物理互動
+- **單一 3.3MB HTML 離線可跑：**MIT 授權完整開源，打包出來就是一個獨立網頁檔，連音效都由 Web Audio 程式碼即時合成
+
+> 💡 **上手避坑贴士：** 上手與自建提醒：① 瀏覽器必須支援 WebGPU（建議用新版 Chrome / Edge，且硬體加速別關）；若自己部署 dist/index.html 到內網伺服器，網址**務必走 HTTPS**（瀏覽器在非 localhost 的純 HTTP 網址下會直接封鎖 WebGPU，點兩下本機開檔或走 localhost 則正常）；② 本機編譯需 Node 20.19+ 或 22.12+（Vite 硬性要求）。
+
+🔗 **原项目仓库**：<https://github.com/EddizEge/nobody>
 
 ### [Agent Sprite Forge v1.1.2](https://github.com/0x0funky/agent-sprite-forge) — 免配額外生圖 API 金鑰，一句話直出逐幀對齊 2D 像素精靈圖與單檔可玩網頁遊戲
 
