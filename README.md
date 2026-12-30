@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-27_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-30-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-35_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-31-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,14 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-30` | **nv-uefi-unlocker v2.3.0-rc7** | 免刷 VBIOS、斷電即復原的 UEFI 預驅動工具，解鎖 GTX 16 / RTX 20 / 30 / 40 系列被砍半的 Tensor AI 算力與開核支援 | `UEFI (Windows / Linux / macOS)` | [GitHub 直达](https://github.com/physicsdolphin/nv-uefi-unlocker) |
+| `2026-12-30` | **WinDroid v0.7.9** | 免 Root、免虛擬機，以使用者態 NT 核心在一般 Android 手機原速裸跑 Windows 10 Mobile ARM64 動態磚系統 | `Android (ARM64)` | [GitHub 直达](https://github.com/WindySha/WinDroid) |
+| `2026-12-30` | **Umber-Finch-check** | 純離線唯讀單檔 Python 腳本，一鍵掃描本機日誌確認 Claude Desktop 是否曾觸發隱藏裝置指紋模組 Umber Finch | `Windows / macOS (Python)` | [GitHub 直达](https://github.com/LayoutXML/Umber-Finch-check) |
+| `2026-12-30` | **Qwen4-35B-A3B Dynamic v3.5 (Unsloth)** | Unsloth 新版 Dynamic v3.5 極致 GGUF 量化權重，支援 Engram SSD 卸載（18GB 記憶體可跑）與內建 MTP 投機解碼加速 | `Windows / macOS / Linux` | [GitHub 直达](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
+| `2026-12-30` | **Dubias (LLM API 指紋檢測)** | 透過 300 個隨機整數分佈指紋與可選 Tokenizer 探測，檢驗大模型 API 中轉站背後真實模型的開源 Web／CLI／SDK 工具 | `Web / Windows / macOS / Linux` | [GitHub 直达](https://github.com/Ikaleio/dubias) |
+| `2026-12-30` | **Joi C1-Avatar (騰訊開源)** | 騰訊開源的單卡消費級顯卡 29 FPS 即時串流數位人模型（RTX 4090 / 50 系列 ≥16GB），支援長時段不崩臉嘴型同步與多畫風驅動 | `Linux / Windows (NVIDIA GPU)` | [GitHub 直达](https://github.com/Tencent/Joi-C1-Avatar) |
+| `2026-12-30` | **Open Artifacts v0.41** | 讓 Claude Code／Cursor／Codex 產出的簡報、白板、試算表與 UI 設計全以本機檔案打開視覺化編輯、匯出並一鍵回傳批註給代理 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/openartifactsai/open-artifacts) |
+| `2026-12-30` | **MiniCPM-o 5.5** | 面壁開源的 35B-A3B MoE 原生全雙工多模態代理模型，邊看視訊邊對話同時執行工具，支援即時插話與 Apache-2.0 商用 | `Linux / GPU / Web` | [GitHub 直达](https://github.com/OpenBMB/MiniCPM-o) |
 | `2026-12-29` | **書童 Pagekin v1.6.0** | 本機優先、作者主導的開源 AI 長篇小說寫作工作台，內建按章人物狀態時間線、伏筆到期提醒與逐段差異改稿 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/EthanYoQ/Pagekin) |
 | `2026-12-29` | **raea v2.0.0-rc1** | 讓 AI 用 React／TypeScript 寫出影片、動態圖形、3D 與遊戲並直接在本機 GPU 渲染與標註回修的跨平台開源引擎 | `macOS / Windows / Linux` | [GitHub 直达](https://github.com/shinyobjectz/raea) |
 | `2026-12-29` | **easy-stock v2.0.3** | 專為港股、A 股與 ETF 打造的本機桌面 AI 投研工具，內建財報估值排雷、持倉四維體檢與多平台復盤共識歸檔 | `macOS / Windows` | [GitHub 直达](https://github.com/jundizhou/easy-stock) |
@@ -19,24 +27,16 @@
 | `2026-12-29` | **Netcatty v2.0** | 純 Rust + GPUI 重寫的跨平台開源 AI 智慧 SSH／SFTP 終端機工作區（內建 Catty AI 運維代理與 WebDAV/S3 同步） | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/binaricat/Netcatty) |
 | `2026-12-29` | **Droidmony v0.1.0** | 免 Root、免虛擬機，直接在一般 Android 手機原速執行華為鴻蒙 HarmonyOS 7（支援手機與 MateBook 桌面雙容器）的開源相容層 | `Android` | [GitHub 直达](https://github.com/NarYuki/Droidmony) |
 | `2026-12-29` | **Tinydroid v0.11.4** | 免開虛擬機，只吃 6MB～25MB 記憶體在 Windows / Linux / 瀏覽器直接執行 Android 11 APK 的極致輕量相容層 | `Windows / Linux / WebAssembly` | [GitHub 直达](https://github.com/zhinea/tinydroid) |
-| `2026-12-29` | **Nobody** | 零貼圖零 3D 掃描，純靠 1.7 萬行 WebGPU 程式碼塞進 3.3MB 網頁即時渲染可互動人臉 | `WebGPU 3.3MB · 591★ · MIT` | [GitHub 直达](https://github.com/EddizEge/nobody) |
-| `2026-12-28` | **OpenUltron v1.0.9** | 免費開源語音控機助手，動嘴替你點 Windows 滑鼠與滑 Android 手機螢幕 | `Win/Android · 5.7k★ · Apache-2.0` | [GitHub 直达](https://github.com/codeWithNitish01/OpenUltron) |
-| `2026-12-28` | **Agent WeChat v4.18.0** | 純 Rust 底層重寫的輕量開源微信桌面端與智能體介面（附主力號防封重要排雷） | `跨平台 Rust · 2.8k★ · MIT` | [GitHub 直达](https://github.com/thisnick/agent-wechat) |
-| `2026-12-28` | **Bento v1.4.0** | 檔案本身就是軟體，把整套簡報編輯器與變形動畫塞進單一 830KB 離線 HTML 檔 | `全平台離線單檔 · 5.8k★ · MIT` | [GitHub 直达](https://github.com/nyblnet/bento) |
-| `2026-12-28` | **HomeLab OS** | 單一 Go 程式給 OpenWrt 軟路由換上現代總控台，附時光機回放與防斷網自動回滾 | `OpenWrt · 1.0k★ · Go` | [GitHub 直达](https://github.com/imetn/homelab-os) |
-| `2026-12-28` | **Blood Browser v0.1.10** | 拋棄臃腫 Chromium 內核，單一 26MB 執行檔省 34 倍記憶體的極速無頭瀏覽器 | `Linux/macOS · 3.2k★ · MIT` | [GitHub 直达](https://github.com/context-dot-dev/blood-browser) |
-| `2026-12-28` | **Agent Sprite Forge v1.1.2** | 免配額外生圖 API 金鑰，一句話直出逐幀對齊 2D 像素精靈圖與單檔可玩網頁遊戲 | `全代理通用 · 9.3k★ · MIT` | [GitHub 直达](https://github.com/0x0funky/agent-sprite-forge) |
-| `2026-12-28` | **Everything (HeyPuter)** | 單一倉庫從零重寫 Photoshop / Premiere / Excel / CAD 等 52 款收費軟體的 MIT 免費平替全家桶 | `Web/跨平台 · 14.6k★ · MIT` | [GitHub 直达](https://github.com/HeyPuter/everything) |
 
 ---
 
 ## 🗂️ 分类导航目录
 
 - [🖥️ 桌面效率与系统增强（6 款）](#-桌面效率与系统增强)
-- [🤖 AI 编程与本地智能体（9 款）](#-ai-编程与本地智能体)
+- [🤖 AI 编程与本地智能体（13 款）](#-ai-编程与本地智能体)
 - [🌐 浏览器与防关联多开（2 款）](#-浏览器与防关联多开)
-- [📱 跨平台虚拟机与系统移植（5 款）](#-跨平台虚拟机与系统移植)
-- [🛠️ 开发者实用工具箱（5 款）](#-开发者实用工具箱)
+- [📱 跨平台虚拟机与系统移植（6 款）](#-跨平台虚拟机与系统移植)
+- [🛠️ 开发者实用工具箱（8 款）](#-开发者实用工具箱)
 
 ---
 
@@ -130,6 +130,62 @@
 ---
 
 ## 🤖 AI 编程与本地智能体
+
+### [Qwen4-35B-A3B Dynamic v3.5 (Unsloth)](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — Unsloth 新版 Dynamic v3.5 極致 GGUF 量化權重，支援 Engram SSD 卸載（18GB 記憶體可跑）與內建 MTP 投機解碼加速
+
+`💻 平台：Windows / macOS / Linux（llama.cpp / Unsloth） ｜ ⭐ 收藏：5.2k ｜ 📜 協議：Apache-2.0`
+
+想在家用電腦跑 Qwen4-35B-A3B（僅啟用 3B 參數的多模態 MoE 鋼炮），一般低位元量化一進長上下文寫程式就容易降智。Unsloth 剛剛更新 Dynamic v3.5 GGUF，累計飆破 5,200 讚與 4,890 萬下載：
+
+- **準度飆升＋思考字數省 10～20%**：在 Terminal Bench 4.1（1M 上下文）、DeepSWE、LiveCodeBench 與 Aider 五大基準全面領先同體積量化，平均恢復率衝上 96%～97.5%
+- **Engram SSD 卸載，18GB 記憶體起飛**：搭配 Unsloth Desktop 自動將 Engram 卸載至固態硬碟，3-bit GGUF 僅需 18GB 記憶體即可本機流暢運行
+- **內建 MTP 投機解碼加速**：每個量化版本均內建 MTP，單張 RTX 5090 實測可飆破 400+ tok/s，採 Apache-2.0 寬鬆可商用協議
+
+> 💡 **上手避坑贴士：** 核對官方更新說明與實跑避坑：① 12 月 28 日剛推送 Dynamic v3.5 更新，若先前下載過舊版 GGUF 務必重新下載才能拿到精度與省 Token 紅利；② 甜品檔位優先選 UD-IQ3_S 或 UD-Q3_K_XL（約 18～19GB 性價比最高），啟用 Engram SSD 卸載務必放在高速 NVMe 固態硬碟上以免拖慢首字延遲。
+
+🔗 **原项目仓库**：<https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF>
+
+### [Joi C1-Avatar (騰訊開源)](https://github.com/Tencent/Joi-C1-Avatar) — 騰訊開源的單卡消費級顯卡 29 FPS 即時串流數位人模型（RTX 4090 / 50 系列 ≥16GB），支援長時段不崩臉嘴型同步與多畫風驅動
+
+`💻 平台：NVIDIA RTX 4090 / 50 系列（≥16GB） ｜ ⭐ 星標：剛開源新銳 ｜ 📜 協議：Apache-2.0 / 社群授權`
+
+以前在本機跑即時嘴型同步數位人，不是得租 H100 機房卡，就是聊不到一分鐘五官跟光影就漂移變形。騰訊剛剛釋出完整推論碼與 Turbo 權重，單張家用顯卡就能流暢跑起即時串流數位人：
+
+- **單張消費級顯卡 29 FPS 即時串流**：基於 MiniMax-H3 骨幹與輕量 TAEH3 解碼器，單張 RTX 4090（24GB）或 RTX 50 系列（≥16GB）即可跑出 29 FPS 即時串流
+- **長時段不崩臉不漂移**：透過因果 KV-Cache 錨定與定期乾淨 KV 刷新，連續對話數分鐘也能鎖死人物五官、眼神、衣著與光影一致
+- **單圖驅動說話、唱歌與多畫風**：真人寫實、3D 動漫角色與風格化寵物通吃，支援即時語音與動作提示詞切換，另附 RTX 5090 720p 超分權重
+
+> 💡 **上手避坑贴士：** 核對官方部署與授權規格：① 顯卡門檻明確限定 RTX 4090（24GB）或 RTX 50 系列 ≥16GB（50 系 16GB 會自動轉 NVFP4 運行），12GB 以下舊卡暫無法直跑；② 程式碼與 720p 超分採 Apache-2.0，但主體權重採 MiniMax-H3 社群授權，商用前務必細看倉庫 LICENSE。
+
+🔗 **原项目仓库**：<https://github.com/Tencent/Joi-C1-Avatar>
+
+### [Open Artifacts v0.41](https://github.com/openartifactsai/open-artifacts) — 讓 Claude Code／Cursor／Codex 產出的簡報、白板、試算表與 UI 設計全以本機檔案打開視覺化編輯、匯出並一鍵回傳批註給代理
+
+`💻 平台：Windows / macOS / Linux（配主流程式代理） ｜ ⭐ 星標：2.3k ｜ 📜 協議：Apache-2.0`
+
+讓程式代理（Claude Code、Codex、Cursor）做簡報或儀表板，以前想調個版面只能來回寫提示詞。由原 baoyu-design 重構的 Open Artifacts 衝破 2,300 星，讓所有 AI 代理成品都能在本機直接視覺化編輯與批註：
+
+- **九大類互動成品全支援**：涵蓋投影片、UI 設計、設計系統、白板、試算表、數據儀表板、文件與短動畫，全以純檔案夾存在本機，免帳號零廠商綁定
+- **所見即所得編輯＋「Send to agent」**：本機瀏覽器開啟就能改標題、拖便利貼、留批註，一鍵把修改意見精準回傳給原代理對話接著改
+- **多格式匯出＋串接 MCP**：支援直接匯出 PDF／PPTX／PNG／HTML，並可授權調用本機模型 API 或既有的 MCP 工具，採 Apache-2.0 開源
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：① 匯入外部 .pptx 時文字方塊垂直對齊偶爾會跑偏，匯入後建議順手校對版面；② 若本機背景服務短暫重啟，設計系統編輯頁可能停住自動儲存（重整分頁即可恢復）；③ 如不需匿名統計，可執行 open-artifacts statistics off 關閉。
+
+🔗 **原项目仓库**：<https://github.com/openartifactsai/open-artifacts>
+
+### [MiniCPM-o 5.5](https://github.com/OpenBMB/MiniCPM-o) — 面壁開源的 35B-A3B MoE 原生全雙工多模態代理模型，邊看視訊邊對話同時執行工具，支援即時插話與 Apache-2.0 商用
+
+`💻 平台：Linux / NVIDIA GPU / 線上試玩 ｜ ⭐ 星標：27.5k ｜ 📜 協議：Apache-2.0`
+
+以前跟 AI 語音或視訊對話，模型要嘛只能你講完它才回，要嘛一調用外部工具就卡住沉默。面壁智慧剛開源的 MiniCPM-o 5.5（35B-A3B MoE 架構）把即時看、聽、說、思考與執行工具全塞進同一條時間軸：
+
+- **邊看邊講還能同時跑工具**：採用時分複用（TDM）原生全雙工架構，執行搜尋或呼叫工具時仍能持續看畫面跟對話，使用者隨時插話也能即時轉向
+- **百億級以下全雙工 SOTA**：僅啟用 3B 參數就在 Omni-StreamingEval（76.6）、FDB v1.5（86.4）與 FDB v3（60.0）橫掃同級，多項指標超車 GPT-Live-1 與 Gemini 4 Live
+- **支援 DuFlex 輕量客製互動策略**：無需外掛複雜狀態機，靠提示詞與工具定義就能控制何時主動開口、何時靜默監控，採寬鬆 Apache-2.0 可商用協議
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：35B-A3B MoE 雖僅啟用 3B 參數，但完整權重載入仍吃顯存，且社群回饋 AWQ 量化搭部分舊版 vLLM 容易報錯（建議升級最新 vLLM／Transformers 並核對官方推論腳本）；另全雙工音訊微調文件尚較精簡，想先測即時打斷效果建議直接點下方線上 Playground 試玩。
+
+🔗 **原项目仓库**：<https://github.com/OpenBMB/MiniCPM-o>
 
 ### [raea v2.0.0-rc1](https://github.com/shinyobjectz/raea) — 讓 AI 用 React／TypeScript 寫出影片、動態圖形、3D 與遊戲並直接在本機 GPU 渲染與標註回修的跨平台開源引擎
 
@@ -295,6 +351,20 @@
 
 ## 📱 跨平台虚拟机与系统移植
 
+### [WinDroid v0.7.9](https://github.com/WindySha/WinDroid) — 免 Root、免虛擬機，以使用者態 NT 核心在一般 Android 手機原速裸跑 Windows 10 Mobile ARM64 動態磚系統
+
+`💻 平台：Android（ARM64 免 Root） ｜ ⭐ 星標：848 ｜ 📜 協議：GPL-3.0`
+
+懷念當年 Lumia 動態磚介面的人有福了。這款剛衝破 840 星的開源硬核專案把改版自 PocketNT 的使用者態 NT 核心塞進一般 Android App，不用刷機也不開虛擬機，直接讓原版 ARM64 Windows 10 Mobile 原速裸跑：
+
+- **原汁原味微軟系統外殼＋內建應用**：從開機精靈、開始畫面動態磚、應用清單、設定、檔案總管到觸控鍵盤與多工切換皆可運作，支援英文與中文介面
+- **ARM64 原速裸跑＋自動下載映像**：不靠傳統虛擬機慢速模擬，ARM64 程式直接在手機處理器執行；首次啟動即自動拉取 `windows.w10p` 映像檔
+- **GPL-3.0 開源＋支援自建系統映像**：內含相片、計算機等專案示範應用，亦提供完整建置文件讓玩家自行編譯與匯入自訂 Windows 映像
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區與官方提醒：① 目前屬「學習研究用早期實驗版」，社群最多回報的是內部連網支援尚不完整，以及部分機型首次啟動卡黑畫面（需稍候映像解壓或依機型排查）；② 適合極客懷舊把玩與研究 NT 核心系統呼叫，暫不建議當主力環境。
+
+🔗 **原项目仓库**：<https://github.com/WindySha/WinDroid>
+
 ### [Droidmony v0.1.0](https://github.com/NarYuki/Droidmony) — 免 Root、免虛擬機，直接在一般 Android 手機原速執行華為鴻蒙 HarmonyOS 7（支援手機與 MateBook 桌面雙容器）的開源相容層
 
 `💻 平台：Android（高通驍龍為主／部分天璣） ｜ ⭐ 星標：502 ｜ 📜 協議：AGPL-3.0`
@@ -369,6 +439,48 @@
 ---
 
 ## 🛠️ 开发者实用工具箱
+
+### [nv-uefi-unlocker v2.3.0-rc7](https://github.com/physicsdolphin/nv-uefi-unlocker) — 免刷 VBIOS、斷電即復原的 UEFI 預驅動工具，解鎖 GTX 16 / RTX 20 / 30 / 40 系列被砍半的 Tensor AI 算力與開核支援
+
+`💻 平台：UEFI 隨身碟（Win / Linux / Hackintosh） ｜ ⭐ 星標：5.2k ｜ 📜 協議：GPL-2.0`
+
+消費級 GeForce 顯卡出廠常被把 FP16／TF32 張量運算砍半限速。這款狂飆 5,200+ 星的 UEFI 工具直接從隨身碟開機、在系統驅動載入前解開限制，還剛加入 16/20/40 系開核支援：
+
+- **實測 AI 算力大幅解放**：FP16／BF16／TF32 吞吐最高約 2.6×、FP8 最高 1.9×；生圖與影片生成提速 14%～75%、DirectML 最高 +94%、LLM prefill 最高 +19%
+- **免刷 VBIOS、斷電立即復原**：透過 UEFI 預驅動鏈式引導進入 Windows／Linux／黑蘋果，全程不改寫顯卡韌體，斷電即刻恢復原廠設定
+- **支援 GTX 16 至 RTX 40 全系列**：涵蓋桌機與筆電顯卡，倉庫另附可互動全系算力天梯圖與逐卡實測相容性清單
+
+> 💡 **上手避坑贴士：** 翻了倉庫破百樓 Issues 報錯區：① 部分筆電混合輸出模式與 RTX 30 系（如 3080 Ti Laptop／3070）在 Windows 開機 10 秒內可能被驅動復位回鎖，筆電需切獨顯直連並照 FAQ 排查；② GTX 16 系在 Windows 下易觸發 Code 43；③ 操作前需先關 Secure Boot，務必讀完官方 FAQ 再動手。
+
+🔗 **原项目仓库**：<https://github.com/physicsdolphin/nv-uefi-unlocker>
+
+### [Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) — 純離線唯讀單檔 Python 腳本，一鍵掃描本機日誌確認 Claude Desktop 是否曾觸發隱藏裝置指紋模組 Umber Finch
+
+`💻 平台：Windows / macOS（Python 3.9+） ｜ ⭐ 星標：494 ｜ 📜 協議：開源單檔腳本`
+
+近期社群在 12 月多款 Claude Desktop 安裝包裡發現名為 Umber Finch 的加密裝置檢查模組（官方稱僅為反濫用測試並已關閉移除）。這款衝近 500 星的單檔 Python 腳本可直接離線盤查你的本機日誌：
+
+- **100% 本機唯讀、完全不連網**：單一檔案 `umber_finch_check.py`（Python 3.9+ 直跑），程式碼極簡可直接肉眼審計，絕不上傳任何本機資訊
+- **四階段精準判讀痕跡**：掃描本機設定與日誌，清楚回報「無痕跡／已啟動／已啟用／報告已被伺服器接收」，並列出對應版本與觸發時間
+- **涵蓋主要受影響版本區間**：自動核對 19.28495.x、19.39161.0～.7、19.56994.x、20.3155.0～.1 等版本，幾秒內確認電腦是否曾被掃描
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 與版本回報：① 雖官方在 19.39161.8 與 20.3155.2 移除該模組，但社群回報 Windows 版 20.5529.0 仍含模組——版本號較新不代表已清除，跑一次腳本最保險；② 僅針對 Claude Desktop 桌面端，只用終端機版 Claude Code（~/.claude）不受影響。
+
+🔗 **原项目仓库**：<https://github.com/LayoutXML/Umber-Finch-check>
+
+### [Dubias (LLM API 指紋檢測)](https://github.com/Ikaleio/dubias) — 透過 300 個隨機整數分佈指紋與可選 Tokenizer 探測，檢驗大模型 API 中轉站背後真實模型的開源 Web／CLI／SDK 工具
+
+`💻 平台：Web / Windows / macOS / Linux（CLI & SDK） ｜ ⭐ 星標：8.7k ｜ 📜 協議：MIT`
+
+用第三方 API 中轉站最怕花錢買頂配模型，背景卻被偷換成廉價小模型。這款狂掃 8,700+ 星的 MIT 開源工具想出一招極客驗真法：請模型隨口報出約 300 個 1～355 的整數，靠各家模型隱藏的數字偏好分佈比對指紋：
+
+- **涵蓋主流模型指紋樣本庫**：收錄 GPT、Claude、Gemini、Grok、Qwen、DeepSeek 等系列樣本，支援 OpenAI 與 Anthropic 標準 API 串流測試
+- **網頁、CLI 與四語言 SDK 全齊**：免裝直接上網頁貼回覆檢測，也提供 npm／Rust／PyPI 的 `lmfpd` 命令列多輪驗證與 TS／Rust／Go／Python SDK
+- **可選 Tokenizer 分詞器二次探測**：開啟 `--tokenizer` 額外核對回傳 Token 數，交叉比對後端分詞器是否與宣稱模型一致
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：① 同家族相近版本或不同推理檔位、以及套了厚重系統提示詞的應用偶爾會統計誤判，結果僅供參考不宜作為唯一舉證；② 網頁版填寫 API 預設走站點代理轉發，測試私人敏感 Key 務必改用本機 CLI 直連最安全。
+
+🔗 **原项目仓库**：<https://github.com/Ikaleio/dubias>
 
 ### [Netcatty v2.0](https://github.com/binaricat/Netcatty) — 純 Rust + GPUI 重寫的跨平台開源 AI 智慧 SSH／SFTP 終端機工作區（內建 Catty AI 運維代理與 WebDAV/S3 同步）
 
