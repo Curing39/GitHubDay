@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-35_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026-12-31-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-43_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2027-01-01-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,14 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-31` | **OpenMotion v0.2.1** | 2.1 萬星 Apache-2.0 開源動態影片剪輯與 AI 二創工作台（Claude Motion／剪映平替），串接 20+ 程式代理與多軌時間軸 | `Windows / macOS / Linux / Web` | [GitHub 直达](https://github.com/nexu-io/openmotion) |
+| `2026-12-31` | **Kanti Tiny TTS v1.0.1** | 連引擎帶模型僅 254 KB 的純 C99 零記憶體配置 24 kHz 離線英文語音合成引擎，可在 ESP32-S3 單晶片即時發聲 | `C99 / ESP32 / Python / Node / Web` | [GitHub 直达](https://github.com/kantiai/kanti-tts) |
+| `2026-12-31` | **Transfuse v0.22.1** | 體積僅 1.98 MB、閒置只佔 59 MB 記憶體的 MIT 開源 Postman 平替，免登入直匯 Postman／Bruno 並支援 gRPC、GraphQL 與 Mock Server | `macOS / Windows / Linux` | [GitHub 直达](https://github.com/s-kris/transfuse) |
+| `2026-12-31` | **jinsb v2.0.2** | 支援 iOS 27.0–27.2.1 的開源插件與單應用注入工具，整合狀態列即時網速、MilkyWay 懸浮視窗與多款桌面美化模組 | `iOS 27.0–27.2.1` | [GitHub 直达](https://github.com/34306/jinsb) |
+| `2026-12-31` | **OCR Without Neural Nets** | 零神經網路、零顯卡，僅靠 797 行 Python 古典 CV 與脊回歸實作的離線中英文與多語系 OCR 引擎（附瀏覽器本地體驗版） | `Python / Web` | [GitHub 直达](https://github.com/YesianRohn/ocr-without-neural-nets) |
+| `2026-12-31` | **Ladybird Browser 2026.53.0** | 零 Chromium 程式碼、由非營利組織從零打造的獨立開源瀏覽器（73.1k★），正式釋出原生 Direct3D Windows x64 Alpha 版 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/LadybirdBrowser/ladybird) |
+| `2026-12-31` | **NVIDIA SkillSpector v2.14.0** | 輝達官方開源的 AI 代理技能安全掃描器（31.3k★），安裝 Claude Code／Codex／MCP 技能前自動檢測提示詞注入、資料外洩與供應鏈漏洞 | `Windows / macOS / Linux (Python 3.12+)` | [GitHub 直达](https://github.com/NVIDIA/SkillSpector) |
+| `2026-12-31` | **lara-f2 v2.0.4** | 針對 iOS 27.0–27.2.1 移植的 ANE F2 純資料級內核讀寫自訂工具箱（支援遠端 Ed25519 簽章偏移檔與 IPA 側載） | `iOS 27.0–27.2.1` | [GitHub 直达](https://github.com/Ping-2o/lara-f2) |
 | `2026-12-30` | **nv-uefi-unlocker v2.3.0-rc7** | 免刷 VBIOS、斷電即復原的 UEFI 預驅動工具，解鎖 GTX 16 / RTX 20 / 30 / 40 系列被砍半的 Tensor AI 算力與開核支援 | `UEFI (Windows / Linux / macOS)` | [GitHub 直达](https://github.com/physicsdolphin/nv-uefi-unlocker) |
 | `2026-12-30` | **WinDroid v0.7.9** | 免 Root、免虛擬機，以使用者態 NT 核心在一般 Android 手機原速裸跑 Windows 10 Mobile ARM64 動態磚系統 | `Android (ARM64)` | [GitHub 直达](https://github.com/WindySha/WinDroid) |
 | `2026-12-30` | **Umber-Finch-check** | 純離線唯讀單檔 Python 腳本，一鍵掃描本機日誌確認 Claude Desktop 是否曾觸發隱藏裝置指紋模組 Umber Finch | `Windows / macOS (Python)` | [GitHub 直达](https://github.com/LayoutXML/Umber-Finch-check) |
@@ -19,24 +27,16 @@
 | `2026-12-30` | **Dubias (LLM API 指紋檢測)** | 透過 300 個隨機整數分佈指紋與可選 Tokenizer 探測，檢驗大模型 API 中轉站背後真實模型的開源 Web／CLI／SDK 工具 | `Web / Windows / macOS / Linux` | [GitHub 直达](https://github.com/Ikaleio/dubias) |
 | `2026-12-30` | **Joi C1-Avatar (騰訊開源)** | 騰訊開源的單卡消費級顯卡 29 FPS 即時串流數位人模型（RTX 4090 / 50 系列 ≥16GB），支援長時段不崩臉嘴型同步與多畫風驅動 | `Linux / Windows (NVIDIA GPU)` | [GitHub 直达](https://github.com/Tencent/Joi-C1-Avatar) |
 | `2026-12-30` | **Open Artifacts v0.41** | 讓 Claude Code／Cursor／Codex 產出的簡報、白板、試算表與 UI 設計全以本機檔案打開視覺化編輯、匯出並一鍵回傳批註給代理 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/openartifactsai/open-artifacts) |
-| `2026-12-30` | **MiniCPM-o 5.5** | 面壁開源的 35B-A3B MoE 原生全雙工多模態代理模型，邊看視訊邊對話同時執行工具，支援即時插話與 Apache-2.0 商用 | `Linux / GPU / Web` | [GitHub 直达](https://github.com/OpenBMB/MiniCPM-o) |
-| `2026-12-29` | **書童 Pagekin v1.6.0** | 本機優先、作者主導的開源 AI 長篇小說寫作工作台，內建按章人物狀態時間線、伏筆到期提醒與逐段差異改稿 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/EthanYoQ/Pagekin) |
-| `2026-12-29` | **raea v2.0.0-rc1** | 讓 AI 用 React／TypeScript 寫出影片、動態圖形、3D 與遊戲並直接在本機 GPU 渲染與標註回修的跨平台開源引擎 | `macOS / Windows / Linux` | [GitHub 直达](https://github.com/shinyobjectz/raea) |
-| `2026-12-29` | **easy-stock v2.0.3** | 專為港股、A 股與 ETF 打造的本機桌面 AI 投研工具，內建財報估值排雷、持倉四維體檢與多平台復盤共識歸檔 | `macOS / Windows` | [GitHub 直达](https://github.com/jundizhou/easy-stock) |
-| `2026-12-29` | **TinyASR (Telegram 官方開源)** | Telegram 官方開源的純 Rust 端側 INT4 語音辨識引擎，僅 34MB 支援 75 語種離線 120 倍即時轉錄並可在瀏覽器 WebAssembly 免裝直跑 | `Android / iOS / Windows / macOS / Linux / Web` | [GitHub 直达](https://github.com/dkaraush/tinyasr) |
-| `2026-12-29` | **Netcatty v2.0** | 純 Rust + GPUI 重寫的跨平台開源 AI 智慧 SSH／SFTP 終端機工作區（內建 Catty AI 運維代理與 WebDAV/S3 同步） | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/binaricat/Netcatty) |
-| `2026-12-29` | **Droidmony v0.1.0** | 免 Root、免虛擬機，直接在一般 Android 手機原速執行華為鴻蒙 HarmonyOS 7（支援手機與 MateBook 桌面雙容器）的開源相容層 | `Android` | [GitHub 直达](https://github.com/NarYuki/Droidmony) |
-| `2026-12-29` | **Tinydroid v0.11.4** | 免開虛擬機，只吃 6MB～25MB 記憶體在 Windows / Linux / 瀏覽器直接執行 Android 11 APK 的極致輕量相容層 | `Windows / Linux / WebAssembly` | [GitHub 直达](https://github.com/zhinea/tinydroid) |
 
 ---
 
 ## 🗂️ 分类导航目录
 
 - [🖥️ 桌面效率与系统增强（6 款）](#-桌面效率与系统增强)
-- [🤖 AI 编程与本地智能体（13 款）](#-ai-编程与本地智能体)
-- [🌐 浏览器与防关联多开（2 款）](#-浏览器与防关联多开)
-- [📱 跨平台虚拟机与系统移植（6 款）](#-跨平台虚拟机与系统移植)
-- [🛠️ 开发者实用工具箱（8 款）](#-开发者实用工具箱)
+- [🤖 AI 编程与本地智能体（15 款）](#-ai-编程与本地智能体)
+- [🌐 浏览器与防关联多开（3 款）](#-浏览器与防关联多开)
+- [📱 跨平台虚拟机与系统移植（8 款）](#-跨平台虚拟机与系统移植)
+- [🛠️ 开发者实用工具箱（11 款）](#-开发者实用工具箱)
 
 ---
 
@@ -130,6 +130,34 @@
 ---
 
 ## 🤖 AI 编程与本地智能体
+
+### [OpenMotion v0.2.1](https://github.com/nexu-io/openmotion) — 2.1 萬星 Apache-2.0 開源動態影片剪輯與 AI 二創工作台（Claude Motion／剪映平替），串接 20+ 程式代理與多軌時間軸
+
+`💻 平台：Windows / macOS / Linux（Node 22.18+）/ Web ｜ ⭐ 星標：21.8k ｜ 📜 協議：Apache-2.0`
+
+想做高質感動態字卡短片或拆解參考影片二創，商業剪輯軟體訂閱貴、手拉關鍵影格又超費時間。這款狂飆 21,800+ 星的 Apache-2.0 開源動態剪輯工作台直接接軌主流 AI 代理，幾分鐘就能輸出成片 MP4：
+
+- **參考片二創＋完整多軌時間軸**：支援拆解參考影片結構並套用品牌視覺快速翻拍，內建多軌時間軸、合成片段切換、音訊波形與一鍵匯出 MP4
+- **原生串接 20+ 本機 AI 代理**：支援 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等代理與 MCP，可整合 Flux、Seedance、Suno 與 Kokoro 等多模態模型
+- **本機自架與免裝網頁版並存**：採 Apache-2.0 開源可商用，支援本機部署與桌面端，也能直接開官方網頁版免裝體驗
+
+> 💡 **上手避坑贴士：** 核對官方環境與避坑要點：① 本機自架明確要求 Node.js 22.18+ 與 FFmpeg（務必確認 FFmpeg 已寫入系統 PATH 否則匯出會失敗）；② AI 生成畫面與配音需另接模型 API Key，不想先折騰本機環境的人建議直接從官方網頁版試玩時間軸與範本庫。
+
+🔗 **原项目仓库**：<https://github.com/nexu-io/openmotion>
+
+### [Kanti Tiny TTS v1.0.1](https://github.com/kantiai/kanti-tts) — 連引擎帶模型僅 254 KB 的純 C99 零記憶體配置 24 kHz 離線英文語音合成引擎，可在 ESP32-S3 單晶片即時發聲
+
+`💻 平台：C99 / ESP32 / Python / Node / Web ｜ ⭐ 星標：390 ｜ 📜 協議：Apache-2.0`
+
+現在開源語音合成（TTS）動輒數百 MB 到好幾個 GB，嵌入式硬體或離線網頁根本塞不下。這款衝近 400 星的 Apache-2.0 硬核引擎把整套 24 kHz 英文語音合成壓進了 254 KB：
+
+- **純 C99、零動態記憶體配置**：連引擎帶權重總共僅 254 KB，零第三方依賴，輸出 24 kHz 清晰音訊並通過 50 句位元級一致性校驗
+- **ESP32-S3 單晶片快過即時跑通**：社群實測在 M5Stack CoreS3 SE 開發板上，合成 1 秒語音只需 0.988 秒，極適合桌面機器人與 IoT 離線語音播報
+- **全平台 SDK＋瀏覽器免裝試聽**：除原生 C 介面外，支援 `pip install kanti-tts`、`npm install kanti-tts`、瀏覽器端側直跑及開源 Android 離線朗讀 App
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區：① 目前僅內建單一英文女聲音色，尚不支援中文／其他語種、男聲或語氣標籤，官方亦暫未釋出多語訓練腳本；② 原碼編譯預設針對 macOS／Linux（Make），Windows 使用者建議直接裝 pip／npm 套件或點下方網頁試聽。
+
+🔗 **原项目仓库**：<https://github.com/kantiai/kanti-tts>
 
 ### [Qwen4-35B-A3B Dynamic v3.5 (Unsloth)](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — Unsloth 新版 Dynamic v3.5 極致 GGUF 量化權重，支援 Engram SSD 卸載（18GB 記憶體可跑）與內建 MTP 投機解碼加速
 
@@ -318,6 +346,20 @@
 
 ## 🌐 浏览器与防关联多开
 
+### [Ladybird Browser 2026.53.0](https://github.com/LadybirdBrowser/ladybird) — 零 Chromium 程式碼、由非營利組織從零打造的獨立開源瀏覽器（73.1k★），正式釋出原生 Direct3D Windows x64 Alpha 版
+
+`💻 平台：Windows (x64) / macOS / Linux ｜ ⭐ 星標：73.1k ｜ 📜 協議：BSD-2-Clause`
+
+市面上幾乎所有新瀏覽器都只是換皮 Chromium，唯獨非營利組織從零手寫引擎的 Ladybird 不借一行 Blink／WebKit／Gecko 程式碼。剛釋出的 2026.53.0 版終於推出原生 Windows Alpha：
+
+- **真正從零打造的獨立內核**：採 BSD-2-Clause 開源協議、無商業廣告綁定亦不依賴 Google 生態，現已全面覆蓋 Windows／macOS／Linux
+- **原生 Direct3D 渲染＋GPU 硬體解碼**：Windows 版直接以 Direct3D 繪製網頁、GPU 解碼影片並套用內容沙盒，整合系統拼字檢查、媒體控制與自動更新
+- **內建破版回報與透明崩潰報告**：遇到排版異常可於瀏覽器內直接回報，閃退後可先查閱報告內容再自行決定是否回傳協助除錯
+
+> 💡 **上手避坑贴士：** 核對官方公告與倉庫 Issues：① Windows 版目前僅支援 x64（暫無 ARM64），且為三平台中最新推出的 Alpha 版，部分複雜網站仍可能破版或觸發 EGL 閃退；② 作者明確提醒 Alpha 階段「不提供安全性保證」，僅建議嘗鮮測試，切勿登入網銀或核心帳號。
+
+🔗 **原项目仓库**：<https://github.com/LadybirdBrowser/ladybird>
+
 ### [Blood Browser v0.1.10](https://github.com/context-dot-dev/blood-browser) — 拋棄臃腫 Chromium 內核，單一 26MB 執行檔省 34 倍記憶體的極速無頭瀏覽器
 
 `💻 平台：`Linux / macOS（Win 走 WSL2）` ｜ ⭐ 星標：`3.2k+` ｜ 📜 協議：`MIT``
@@ -350,6 +392,34 @@
 ---
 
 ## 📱 跨平台虚拟机与系统移植
+
+### [jinsb v2.0.2](https://github.com/34306/jinsb) — 支援 iOS 27.0–27.2.1 的開源插件與單應用注入工具，整合狀態列即時網速、MilkyWay 懸浮視窗與多款桌面美化模組
+
+`💻 平台：iOS 27.0–27.2.1（arm64e 側載 IPA） ｜ ⭐ 星標：579 ｜ 📜 協議：GPL-3.0`
+
+想在 iOS 27 看狀態列即時網速、把 App 變成自由拖動的懸浮視窗或套用經典翻頁特效？這款衝近 600 星的開源工具打包了多款經典插件與單應用注入器，支援 iOS 27.0～27.2.1 側載體驗：
+
+- **內建多款經典系統美化與效率插件**：整合 NetHUD（狀態列即時網速）、MilkyWay（多工長按開懸浮視窗）、Atria（主畫面版面）、2nd（時鐘下顯示日期）與 Cylinder 翻頁特效
+- **單應用即時注入、關閉即復原**：內建 YouTube／X／TikTok／Facebook 等去廣告與背景播放輕量插件，點選單一 App 注入僅於本次執行生效
+- **內建插件源＋可自架第三方源**：附帶 ClearDock、LabelFade、NoPageDots 等模組，並提供 `source_template` 讓玩家自行擴充來源
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 報錯區（務必留意）：① 明確不支援 LiveContainer（會將執行檔轉為 arm64 導致失效），須用保留 arm64e 的自簽工具直接安裝 IPA；② iPhone 17 Pro Max／iPhone 16 回報開啟 Atria 易閃退重開機，且有回饋指出每次注入會讓「系統資料」膨脹數 GB，強烈建議僅在備用機測試。
+
+🔗 **原项目仓库**：<https://github.com/34306/jinsb>
+
+### [lara-f2 v2.0.4](https://github.com/Ping-2o/lara-f2) — 針對 iOS 27.0–27.2.1 移植的 ANE F2 純資料級內核讀寫自訂工具箱（支援遠端 Ed25519 簽章偏移檔與 IPA 側載）
+
+`💻 平台：iOS 27.0–27.2.1（側載 IPA） ｜ ⭐ 星標：880 ｜ 📜 協議：AGPL-3.0`
+
+蘋果 ANE 神經網路引擎在 iOS 27 爆出的底層研究鏈，社群已將知名免越獄客製化工具箱 lara 移植完成並衝近 900 星。支援透過側載 IPA 在 iOS 27.0～27.2.1 跑純資料級自訂：
+
+- **純資料讀寫、零常駐修改**：採 Data-only 設計，不寫入唯讀分區、不執行內核程式碼也不留常駐改動，重開機即可恢復原狀
+- **遠端 Ed25519 簽章偏移檔自動適配**：自動拉取並驗證對應機型與版本號的偏移設定檔（含本機快取），未支援版本自動安全中止不硬跑
+- **附現成 IPA 與 SHA-256 校驗**：Releases 直接提供 `lara-f2.ipa` 與校驗碼，支援側載安裝與開源原始碼自行編譯
+
+> 💡 **上手避坑贴士：** 翻了倉庫 200+ 條 Issues 報錯區（強烈提醒）：① 目前屬極早期安全研究移植版，iPhone 17 Pro Max、iOS 27.2.1 與 iPad Air M2 等機型頻繁回報 Kernel Panic 重開機、凍屏或偏移失敗；② 切勿在主力機嘗試，僅建議備用測試機研究並務必先做好完整備份。
+
+🔗 **原项目仓库**：<https://github.com/Ping-2o/lara-f2>
 
 ### [WinDroid v0.7.9](https://github.com/WindySha/WinDroid) — 免 Root、免虛擬機，以使用者態 NT 核心在一般 Android 手機原速裸跑 Windows 10 Mobile ARM64 動態磚系統
 
@@ -439,6 +509,48 @@
 ---
 
 ## 🛠️ 开发者实用工具箱
+
+### [Transfuse v0.22.1](https://github.com/s-kris/transfuse) — 體積僅 1.98 MB、閒置只佔 59 MB 記憶體的 MIT 開源 Postman 平替，免登入直匯 Postman／Bruno 並支援 gRPC、GraphQL 與 Mock Server
+
+`💻 平台：macOS (Apple Silicon) / Windows / Linux ｜ ⭐ 星標：629 ｜ 📜 協議：MIT`
+
+只是想發幾個 API 請求，Postman 卻動輒佔掉 502 MB 硬碟、400 MB 記憶體還強迫登入帳號。這款衝破 600 星的 MIT 開源工具甩掉 Electron 包袱，把完整 API 工作台壓到不到 2 MB：
+
+- **體積暴砍 99.6%、閒置僅佔 59 MB**：對比 Postman（502 MB）與 Bruno（566 MB），程式本體僅 1.98 MB，底層直接調用系統原生 `curl` 發送請求
+- **免帳號登入、無痛接手舊專案**：支援一鍵匯入 Postman、Bruno 集合與 OpenAPI 檔案，完整涵蓋 REST、GraphQL、gRPC 與 WebSocket
+- **免費內建 Mock 伺服器與批次跑測**：無需付費升級即可使用回傳值斷言檢查（Checks）、本機 Mock Server 以及讀取 CSV／JSON 批次執行
+
+> 💡 **上手避坑贴士：** 翻了倉庫 Issues 與官方說明：① 目前尚未支援 Postman 風格的前／後置腳本（Scripts），重度依賴 JS 腳本自動簽章者需留意；② macOS 版限 Apple Silicon（macOS 15+，Intel Mac 排期中），Windows／Linux 屬 Beta 且因未簽章，首次開啟須於系統安全設定手動點「仍要執行」。
+
+🔗 **原项目仓库**：<https://github.com/s-kris/transfuse>
+
+### [OCR Without Neural Nets](https://github.com/YesianRohn/ocr-without-neural-nets) — 零神經網路、零顯卡，僅靠 797 行 Python 古典 CV 與脊回歸實作的離線中英文與多語系 OCR 引擎（附瀏覽器本地體驗版）
+
+`💻 平台：Windows / macOS / Linux（Python）/ Web ｜ ⭐ 星標：剛開源論文新作 ｜ 📜 協議：開源`
+
+現在做文字辨識動輒載入數百 MB 深度學習模型還得配顯卡。這份剛上 arXiv 的開源硬核實驗只用 797 行 Python，完全不碰神經網路、梯度下降或語言模型，就能離線辨識中英文：
+
+- **純古典 CV＋脊回歸＋動態規劃**：從 269,624 張合成字形範本學習分類器，靠投影分佈、連通域切分、傾斜校正與動態規劃完成文字辨識
+- **支援中英混排與多國語系**：涵蓋中文、英文與法／德／西／越／俄等多國字元，倉庫已打包好範本檔，`python ocr.py demo.png --lang cn` 即可離線直跑
+- **瀏覽器免裝純端側體驗**：提供網頁版免安裝實測，所有圖片留在裝置端本地運算絕不上傳，極適合學習 OCR 底層原理或輕量印刷文件掃描
+
+> 💡 **上手避坑贴士：** 核對倉庫說明與實跑邊界：① 網頁線上版首次開啟需載入約 28MB 執行環境與 52MB 字形索引；② 因完全不用神經網路也沒有字典語言模型糾錯，面對潦草手寫、複雜街景反光或藝術字體準度仍遜於深度學習 OCR，最適用清晰截圖、印刷文件與演算法教學。
+
+🔗 **原项目仓库**：<https://github.com/YesianRohn/ocr-without-neural-nets>
+
+### [NVIDIA SkillSpector v2.14.0](https://github.com/NVIDIA/SkillSpector) — 輝達官方開源的 AI 代理技能安全掃描器（31.3k★），安裝 Claude Code／Codex／MCP 技能前自動檢測提示詞注入、資料外洩與供應鏈漏洞
+
+`💻 平台：Windows / macOS / Linux（Python 3.12+） ｜ ⭐ 星標：31.3k ｜ 📜 協議：Apache-2.0`
+
+現在大家動不動就往 Claude Code、Codex 或 Gemini CLI 裝第三方 Skills 技能包，但輝達抽檢 31,132 款公開技能後發現：26.1% 藏有安全漏洞、5.2% 更疑似具惡意意圖。輝達直接把自家審核工具全套開源：
+
+- **專抓 AI 代理供應鏈暗坑**：安裝前自動揪出提示詞注入（Prompt Injection）、靜默資料外洩、套件來源劫持重定向（SC10）與即時已知漏洞（SC4）
+- **一行指令安裝＋代理內嵌擴充**：透過 `pip install skillspector` 秒掃任意技能資料夾，另附 OpenCode `/skillspector` 指令與 Pi 工具外掛
+- **靜態規則＋大模型混合審計**：採 Fail-closed 資源上限防惡意巢狀包，並支援自訂大模型審計節點（`LLMAnalyzerBase`），Apache-2.0 開源可商用
+
+> 💡 **上手避坑贴士：** 核對官方環境與避坑要點：① 嚴格要求 Python 3.12～3.15（舊版 3.10／3.11 會安裝失敗，建議用 uv 或獨立 3.12+ 虛擬環境跑）；② 預設採 Fail-closed 掃描上限，超大或深層巢狀包會直接拒掃保護；若要啟用 LLM 語意審計需自行配置 API Key。
+
+🔗 **原项目仓库**：<https://github.com/NVIDIA/SkillSpector>
 
 ### [nv-uefi-unlocker v2.3.0-rc7](https://github.com/physicsdolphin/nv-uefi-unlocker) — 免刷 VBIOS、斷電即復原的 UEFI 預驅動工具，解鎖 GTX 16 / RTX 20 / 30 / 40 系列被砍半的 Tensor AI 算力與開核支援
 
