@@ -1,6 +1,6 @@
 # 📦 GitHubDay · 每日开源神器与实测避坑清单
 
-[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-43_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2027-01-01-6366F1?style=for-the-badge)
+[![Telegram 实时推送](https://img.shields.io/badge/Telegram_%E6%AF%8F%E6%97%A5%E5%AE%9E%E6%97%B6%E6%8E%A8%E9%80%81-%40GitHubDay-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/GitHubDay) ![已收录神器](https://img.shields.io/badge/%E5%B7%B2%E6%94%B6%E5%BD%95%E7%A5%9E%E5%99%A8-50_%E6%AC%BE-10B981?style=for-the-badge) ![最近更新](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2027-01-02-6366F1?style=for-the-badge)
 
 > **持续筛选普通人与开发者真正用得上的 GitHub 开源桌面平替、跨平台黑科技与 AI 实用工具。**  
 > 与只抄官方 `README` 吹神器的搬运清单不同，本库在收录每款工具时均同步扒取原仓库 **`Issues` 报错区与系统限制**，附上大白话 **💡 上手避坑贴士与解决方案**，帮你省掉踩坑折腾的时间。  
@@ -12,6 +12,13 @@
 
 | 收录日期 | 开源项目 | 一句话核心痛点解决 | 平台 / 规格 | 原仓库 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2027-01-01` | **Ardia Browser v0.2.53** | Rust + GPUI 打造的五端開源瀏覽器，支援單窗雙核心、垂直側邊欄、三欄分屏與滿血 uBlock Origin | `全平台` | [GitHub 直达](https://github.com/ardia-browser/ardia) |
+| `2027-01-01` | **鴿子下載 v2.5.1 (GeZi-downloader)** | 打通誇克/阿里/迅雷/UC/移動/115/天翼/PikPak 八大網盤的開源 Windows 高併發直鏈下載器 | `Windows` | [GitHub 直达](https://github.com/huaotem-bot/GeZi-downloader) |
+| `2027-01-01` | **Windfall v0.3.1** | 讓 Apple Silicon M4 Mac 與樹莓派 5 透過 Thunderbolt 外接 NVIDIA / AMD 獨顯的開源 Metal 驅動 | `macOS / Arm` | [GitHub 直达](https://github.com/geerlingguy/windfall) |
+| `2027-01-01` | **綠豆 TTS (lvdou-tts)** | 僅 89KB 的開源中文離線語音合成模型，瀏覽器免聯網 48ms 極速出聲 | `Web / CLI` | [GitHub 直达](https://github.com/di404/lvdou-tts) |
+| `2027-01-01` | **unkernel** | 把真正 Linux 7 核心編譯成單一 WebAssembly 模組，免 Docker 免模擬器在瀏覽器秒開 Debian / Alpine | `Web / CLI` | [GitHub 直达](https://github.com/pithings/unkernel) |
+| `2027-01-01` | **Windows 3.1 WebAssembly** | 免掛 DOSBox 或虛擬機，用 WebAssembly 在瀏覽器原生秒開 Windows 3.1 完整桌面 | `Web` | [GitHub 直达](https://github.com/john-leitch/john-leitch.github.io) |
+| `2027-01-01` | **Blood Ouroboros v0.9** | 橫跨 9,502 種程式語言的離線 WebAssembly 自繁殖閉環與 3D 互動視覺化（74 倍刷新世界紀錄） | `Web / Docker` | [GitHub 直达](https://github.com/ghuntley/blood-ouroboros) |
 | `2026-12-31` | **OpenMotion v0.2.1** | 2.1 萬星 Apache-2.0 開源動態影片剪輯與 AI 二創工作台（Claude Motion／剪映平替），串接 20+ 程式代理與多軌時間軸 | `Windows / macOS / Linux / Web` | [GitHub 直达](https://github.com/nexu-io/openmotion) |
 | `2026-12-31` | **Kanti Tiny TTS v1.0.1** | 連引擎帶模型僅 254 KB 的純 C99 零記憶體配置 24 kHz 離線英文語音合成引擎，可在 ESP32-S3 單晶片即時發聲 | `C99 / ESP32 / Python / Node / Web` | [GitHub 直达](https://github.com/kantiai/kanti-tts) |
 | `2026-12-31` | **Transfuse v0.22.1** | 體積僅 1.98 MB、閒置只佔 59 MB 記憶體的 MIT 開源 Postman 平替，免登入直匯 Postman／Bruno 並支援 gRPC、GraphQL 與 Mock Server | `macOS / Windows / Linux` | [GitHub 直达](https://github.com/s-kris/transfuse) |
@@ -20,19 +27,12 @@
 | `2026-12-31` | **Ladybird Browser 2026.53.0** | 零 Chromium 程式碼、由非營利組織從零打造的獨立開源瀏覽器（73.1k★），正式釋出原生 Direct3D Windows x64 Alpha 版 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/LadybirdBrowser/ladybird) |
 | `2026-12-31` | **NVIDIA SkillSpector v2.14.0** | 輝達官方開源的 AI 代理技能安全掃描器（31.3k★），安裝 Claude Code／Codex／MCP 技能前自動檢測提示詞注入、資料外洩與供應鏈漏洞 | `Windows / macOS / Linux (Python 3.12+)` | [GitHub 直达](https://github.com/NVIDIA/SkillSpector) |
 | `2026-12-31` | **lara-f2 v2.0.4** | 針對 iOS 27.0–27.2.1 移植的 ANE F2 純資料級內核讀寫自訂工具箱（支援遠端 Ed25519 簽章偏移檔與 IPA 側載） | `iOS 27.0–27.2.1` | [GitHub 直达](https://github.com/Ping-2o/lara-f2) |
-| `2026-12-30` | **nv-uefi-unlocker v2.3.0-rc7** | 免刷 VBIOS、斷電即復原的 UEFI 預驅動工具，解鎖 GTX 16 / RTX 20 / 30 / 40 系列被砍半的 Tensor AI 算力與開核支援 | `UEFI (Windows / Linux / macOS)` | [GitHub 直达](https://github.com/physicsdolphin/nv-uefi-unlocker) |
-| `2026-12-30` | **WinDroid v0.7.9** | 免 Root、免虛擬機，以使用者態 NT 核心在一般 Android 手機原速裸跑 Windows 10 Mobile ARM64 動態磚系統 | `Android (ARM64)` | [GitHub 直达](https://github.com/WindySha/WinDroid) |
-| `2026-12-30` | **Umber-Finch-check** | 純離線唯讀單檔 Python 腳本，一鍵掃描本機日誌確認 Claude Desktop 是否曾觸發隱藏裝置指紋模組 Umber Finch | `Windows / macOS (Python)` | [GitHub 直达](https://github.com/LayoutXML/Umber-Finch-check) |
-| `2026-12-30` | **Qwen4-35B-A3B Dynamic v3.5 (Unsloth)** | Unsloth 新版 Dynamic v3.5 極致 GGUF 量化權重，支援 Engram SSD 卸載（18GB 記憶體可跑）與內建 MTP 投機解碼加速 | `Windows / macOS / Linux` | [GitHub 直达](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) |
-| `2026-12-30` | **Dubias (LLM API 指紋檢測)** | 透過 300 個隨機整數分佈指紋與可選 Tokenizer 探測，檢驗大模型 API 中轉站背後真實模型的開源 Web／CLI／SDK 工具 | `Web / Windows / macOS / Linux` | [GitHub 直达](https://github.com/Ikaleio/dubias) |
-| `2026-12-30` | **Joi C1-Avatar (騰訊開源)** | 騰訊開源的單卡消費級顯卡 29 FPS 即時串流數位人模型（RTX 4090 / 50 系列 ≥16GB），支援長時段不崩臉嘴型同步與多畫風驅動 | `Linux / Windows (NVIDIA GPU)` | [GitHub 直达](https://github.com/Tencent/Joi-C1-Avatar) |
-| `2026-12-30` | **Open Artifacts v0.41** | 讓 Claude Code／Cursor／Codex 產出的簡報、白板、試算表與 UI 設計全以本機檔案打開視覺化編輯、匯出並一鍵回傳批註給代理 | `Windows / macOS / Linux` | [GitHub 直达](https://github.com/openartifactsai/open-artifacts) |
 
 ---
 
 ## 🗂️ 分类导航目录
 
-- [🖥️ 桌面效率与系统增强（6 款）](#-桌面效率与系统增强)
+- [🖥️ 桌面效率与系统增强（13 款）](#-桌面效率与系统增强)
 - [🤖 AI 编程与本地智能体（15 款）](#-ai-编程与本地智能体)
 - [🌐 浏览器与防关联多开（3 款）](#-浏览器与防关联多开)
 - [📱 跨平台虚拟机与系统移植（8 款）](#-跨平台虚拟机与系统移植)
@@ -41,6 +41,104 @@
 ---
 
 ## 🖥️ 桌面效率与系统增强
+
+### [Ardia Browser v0.2.53](https://github.com/ardia-browser/ardia) — Rust + GPUI 打造的五端開源瀏覽器，支援單窗雙核心、垂直側邊欄、三欄分屏與滿血 uBlock Origin
+
+`💻 平台：macOS 14+ / Windows / Linux / iOS / Android ｜ ⭐ 星標：6.4k+（v0.2.53） ｜ 📜 協議：GPL-3.0`
+
+自從 Arc 停止主線更新、Google 強推 Manifest V3 砍廣告攔截後，許多人都在找順手的現代化平替。這款以 Rust + GPUI 打造、打通電腦與手機五端的開源瀏覽器 Ardia 剛推送最新桌面引擎，原生整合垂直側邊欄、多視窗分屏與滿血廣告攔截：
+
+- **macOS 單窗雙核心黑科技**：在同一個視窗裡同時整合 Chromium 與 WebKit 雙引擎，可針對特定網站單獨指定渲染核心並自動記憶，兼顧相容性與蘋果省電優勢
+- **類 Arc 垂直側邊欄與三欄分屏**：支援工作/個人設定檔隔離、拖曳分頁直接開最多三欄並排檢視、切換分頁時影片自動浮動畫中畫，並原生內建滿血 uBlock Origin 與 Chrome 擴充商店相容
+- **為開發者與 AI 代理而生**：內建 CLI 指令列工具與 MCP 操控支援，讓 AI 代理操作網頁時大幅節省 Token 與效能開銷，五端涵蓋 macOS、Windows、Linux、iPhone（TestFlight）與 Android
+
+> 💡 **上手避坑贴士：** 看過官方文件與安全政策需留意：第一，macOS 版本最低要求 **macOS 14+**，且「單窗 Chromium + WebKit 雙核心」為 macOS 專屬特性；第二，Windows 版目前仍處於 `windows-alpha` 早期測試階段（雖然安裝檔已透過 SignPath 簽章，但功能完整度與自動更新穩定性仍以 macOS/Linux 優先）；第三，想從源碼自行編譯需固定版本的 Rust 工具鏈、Node 24 與 Xcode 26+，一般用戶直接從 Releases 下載成品安裝檔最省事。
+
+🔗 **原项目仓库**：<https://github.com/ardia-browser/ardia>
+
+### [鴿子下載 v2.5.1 (GeZi-downloader)](https://github.com/huaotem-bot/GeZi-downloader) — 打通誇克/阿里/迅雷/UC/移動/115/天翼/PikPak 八大網盤的開源 Windows 高併發直鏈下載器
+
+`💻 平台：Windows（.NET 4.8 原生免安裝/安裝包） ｜ ⭐ 星標：8.1k+（v2.5.1 新發） ｜ 📜 協議：AGPL-3.0`
+
+下載大模型權重或大型資料包時，最煩各家網盤逼裝肥大客戶端、還得先轉存塞爆免費空間。剛衝上 8,100+ 星的開源 Windows 桌面下載器「鴿子下載（GeZi）」放出 v2.5.1 新版，一口氣打通誇克、UC、阿里、迅雷、移動 139、115、天翼與 PikPak 八大主流網盤：
+
+- **免轉存直下不佔空間**：誇克、UC、移動與 115 分享連結右鍵即可免轉存解析直鏈（支援口令與截圖辨識二維碼），天翼與 PikPak 亦會在借用暫存目錄取鏈後自動清空殘留
+- **最高 2,048 條併發與斷點續傳**：單檔最高可拉滿 2,048 連線並提供三檔效能模式，各網盤獨立併發不互相攤薄，且內建被限流自動降併發、傳統硬碟自動合併寫入保護機制
+- **內嵌官方登入與按網域分代理**：透過內嵌 WebView2 隔離多帳號 Cookie，PikPak 預設自動走系統代理、其餘網盤直連，且內建深色模式與 SSD 邊下邊播
+
+> 💡 **上手避坑贴士：** 翻過倉庫 Issues 報錯區需留意三件事：第一，本軟體基於 .NET Framework 4.8 + WPF 開發，**僅支援 Windows**（目前亦不支援百度網盤）；第二，**免轉存直鏈任務不保證斷點續傳**，大檔下載建議先轉存；第三，誇克取鏈若觸發 401/412 限流偶爾會誤報「登入態已失效」，遇到時別狂點重試以免加重風控，先調低併發上限再續傳最穩；另部分外接硬碟可能被判為未知介質而強制鎖定機械硬碟保守連線數。
+
+🔗 **原项目仓库**：<https://github.com/huaotem-bot/GeZi-downloader>
+
+### [Windfall v0.3.1](https://github.com/geerlingguy/windfall) — 讓 Apple Silicon M4 Mac 與樹莓派 5 透過 Thunderbolt 外接 NVIDIA / AMD 獨顯的開源 Metal 驅動
+
+`💻 平台：macOS (Apple Silicon) / Arm Linux / Raspberry Pi 5 ｜ ⭐ 星標：179+（v0.3.1 新發） ｜ 📜 協議：GPL-3.0`
+
+自從蘋果換上自研晶片，Mac 外接獨立顯示卡就被官方徹底封死。硬體極客 Jeff Geerling 剛為開源 Metal 驅動 Windfall 打通 Apple Silicon 支援，在 macOS 27 上搭配 Thunderbolt 4 轉接塢就能熱插拔點亮 NVIDIA 與 AMD 桌機獨顯（同時支援樹莓派 5 與 Arm 主機）：
+
+- **入門款 M4 算力越級暴漲**：原本圖形跑分僅 5.5 萬分的入門款 M4 Mac mini，外接一張 RX 9070 XT 跑分直接衝到 24 萬分，越級壓過 M4 Max 工作站，插上旗艦工作站卡更能反超 M3 Ultra
+- **廣泛相容新舊 A 卡與 N 卡**：已實測打通從 RX 580、RX 6700 XT、RX 9070 XT 到 RTX 3060、RTX 3080 Ti、RTX PRO 6000 Blackwell 等多款顯卡，支援 HDMI / DisplayPort 輸出與解析度切換
+- **開源 Metal 驅動與自動化選單**：支援開機與插上轉接塢時自動掛載顯卡，並附完整硬體移植文件與持續更新的 CI 建置包，全套驅動以 GPL-3.0 開源釋出
+
+> 💡 **上手避坑贴士：** 翻過倉庫 Issues 報錯區有三個必看門檻：第一，目前在 Apple Silicon Mac 上執行仍需**先關閉系統完整性保護（SIP）**，免關 SIP 的方案還在開發中；第二，部分具備 32GB Resizable BAR 的顯卡（如 RTX 5090 Laptop 行動版）會撞上 macOS `IOPCIConfigurator` 1GB 上限導致無法分配記憶體；第三，多螢幕延伸桌面與透過 eGPU 渲染完整 macOS 桌面仍在完善階段，現階段最適合進階極客做圖形與運算加速測試。
+
+🔗 **原项目仓库**：<https://github.com/geerlingguy/windfall>
+
+### [綠豆 TTS (lvdou-tts)](https://github.com/di404/lvdou-tts) — 僅 89KB 的開源中文離線語音合成模型，瀏覽器免聯網 48ms 極速出聲
+
+`💻 平台：Web（離線 Wasm）/ Linux / macOS / Windows ｜ ⭐ 星標：219+（新發） ｜ 📜 協議：程式碼 MIT（權重限非商）`
+
+動輒幾百 MB 的語音合成模型終於被瘦身到不可思議的程度！剛開源的綠豆 TTS 把整套中文聲學權重狠壓到 89,163 位元組（89KB），連它自己產出的一段 2.6 秒 WAV 音檔（123KB）都比整個模型還要重，老舊瀏覽器靠基礎 WebAssembly 就能完全斷網跑通：
+
+- **砍掉龐大聲碼器、48ms 極速出聲**：改用純訊號處理搭配微型網路預測基頻與聲道濾波，將聲帶振動與呼吸氣流分開渲染，2.6 秒語音僅需 48 毫秒就能算完
+- **內建多音字與變調處理**：搭配僅 10KB 的芝麻轉拼音模組，網頁端直接輸入中文即可朗讀，在 100 句盲測中漢字辨識錯誤率僅 2.82%（NISQA v2 達 4.32）
+- **附 C++20 指令列與完整訓練腳本**：除了免安裝網頁試玩，倉庫也附上原生 CLI 與 PyTorch 訓練流程，方便塞進嵌入式裝置或瀏覽器擴充功能
+
+> 💡 **上手避坑贴士：** 翻過倉庫 Issues 與授權文件需留意兩大重點：第一，雖然程式碼採 MIT 開源，但預設語音權重係基於標貝 BZNSYP 語料訓練，**目前僅限非商業用途**，想商用需自行換語料重訓；第二，模型目前專注於純中文（中英混排仍在社群討論中），且在 Windows 下執行測試腳本 `scripts/verify_web.mjs` 可能遇到 `chdir` 路徑報錯，建議直接用 `python3 -m http.server -d web` 本機預覽最穩。
+
+🔗 **原项目仓库**：<https://github.com/di404/lvdou-tts>
+
+### [unkernel](https://github.com/pithings/unkernel) — 把真正 Linux 7 核心編譯成單一 WebAssembly 模組，免 Docker 免模擬器在瀏覽器秒開 Debian / Alpine
+
+`💻 平台：Web / Node.js / Linux / macOS / Windows ｜ ⭐ 星標：8.1k+ ｜ 📜 協議：GPL-2.0 / MIT`
+
+不用掛肥大的整機模擬器、也不用裝 Docker 或開硬體虛擬化！知名開源生態 UnJS 與 Nitro 作者打造的 unkernel 建倉短短一個半月已衝破 8,100 星，直接將真正 Linux 7.x 核心編譯成單一 4.1MB WebAssembly 模組，點開網頁就能秒開帶終端機、圖形桌面、音效與持久硬碟的完整 Linux 環境：
+
+- **真核心非模擬、速度逼近原生**：系統呼叫（syscalls）、記憶體管理（MMU）、ext4 檔案系統與 TCP/IP 全以原生 Wasm 執行，啟動核心僅需約 125ms，fork 與檔案讀寫延遲比傳統 QEMU 快上十倍以上
+- **原樣直跑 Alpine / Debian 套件**：使用者空間透過內建 aarch64 JIT 引擎執行，無需重新編譯就能直接安裝與運行現成 Debian 13 與 Alpine Linux 軟體套件
+- **免權限本機隔離沙盒**：免裝 Docker、免管理員權限即可在瀏覽器或 Node.js 裡跑起隔離環境，特別適合拿來當 AI 程式代理的安全執行沙盒，不怕亂掃本機硬碟
+
+> 💡 **上手避坑贴士：** 翻過倉庫 Issues 報錯區需留意：目前官方映像主要提供 Alpine 與 Debian（aarch64），其他發行版仍在規劃中；實測部分高度依賴 `sched_yield()` 的多執行緒程式會出現明顯效能衰減（官方追蹤中），且自行部署網頁端時伺服器必須正確開啟 COOP/COEP 標頭才能啟用 SharedArrayBuffer 多核模式。
+
+🔗 **原项目仓库**：<https://github.com/pithings/unkernel>
+
+### [Windows 3.1 WebAssembly](https://github.com/john-leitch/john-leitch.github.io) — 免掛 DOSBox 或虛擬機，用 WebAssembly 在瀏覽器原生秒開 Windows 3.1 完整桌面
+
+`💻 平台：Web（全平台瀏覽器免安裝） ｜ 🔥 X 熱度：9.1k+ 瀏覽 / 59 收藏 ｜ 📜 性質：開源技術展示`
+
+微軟封存 34 年的 Windows 3.1 原始碼才剛流出，安全研究員 John Leitch 直接用 Claude Opus 5.6 把整套系統跨架構編譯成原生 WebAssembly，不用掛 DOSBox 或任何 x86 虛擬機，點開網頁就能秒進經典 16 位元桌面：
+
+- **純原生 WebAssembly 裸跑**：不靠硬體指令模擬器硬撐，直接在瀏覽器沙盒裡以全速執行系統核心與圖形介面，切換解析度、色彩模式與 CRT 螢幕特效都順暢不卡頓
+- **經典內建元件完整復活**：實測檔案管理員、控制台、寫字板、踩地雷、接龍紙牌、系統音效、列印甚至序列埠通訊都已跑通，操作手感幾乎還原當年實機
+- **右上角內建雙向檔案面板**：支援直接掛載與交換本機檔案，想懷舊測試老舊 16 位元應用程式或把玩系統架構，開分頁就能零安裝體驗
+
+> 💡 **上手避坑贴士：** 實測使用需留意：開啟頁面後預設會直接進入 640×480 16 色模式，若在高解析度螢幕上覺得視窗偏小，可從頂部工具列直接切換解析度與全速模式；由於是瀏覽器沙盒執行，系統內的所有修改與暫存檔案在重新整理分頁後都會重置，想保存測試資料記得先透過右上角 Files 面板匯出。
+
+🔗 **原项目仓库**：<https://github.com/john-leitch/john-leitch.github.io>
+
+### [Blood Ouroboros v0.9](https://github.com/ghuntley/blood-ouroboros) — 橫跨 9,502 種程式語言的離線 WebAssembly 自繁殖閉環與 3D 互動視覺化（74 倍刷新世界紀錄）
+
+`💻 平台：Web / Docker / Linux / macOS ｜ ⭐ 星標：28+（新發） ｜ 📜 協議：未標註`
+
+知名工程師 Geoffrey Huntley 剛放出的 2027 跨年極客狂想作：把塵封多年的 128 種語言自繁殖（Quine Relay）紀錄一次翻了 74 倍，從 Blood 語言起跑，在離線 WebAssembly 沙盒裡接力吐出 9,502 種不同語言的原始碼，最後一棒一字不差還原回最初的 12.68 MB 種子檔：
+
+- **74 倍刷新世界紀錄**：完整涵蓋 89 大類共 9,502 種獨立程式語言，全程嚴格透過標準輸入輸出（stdout → stdin）在離線 Wasmer 7.6.0 沙盒裡無縫接力跑完閉環
+- **橫掃 5.2 萬候選語言**：以多代理集群將全球現存有公開文件的程式語言幾乎榨乾，連全網只剩一份老舊網頁的冷門古董語言都靠位元組級報錯回饋跑通
+- **附完整 Docker 與 3D 互動頁**：倉庫直接附上含 1,277 套 Wasm 執行期與直譯器的 Dockerfile 及 WebGL2 3D 視覺化瀏覽器，本機或線上都能直接檢視 9,502 種語言接力過程
+
+> 💡 **上手避坑贴士：** 實測與看過倉庫說明需留意：本機啟動互動網頁時不能直接開靜態 HTML，必須用內建的 `python3 web/tools/serve.py 8764` 才能自動補上 COOP/COEP 標頭以啟用 SharedArrayBuffer；若要自行重編 30 秒預告片則僅支援 macOS（依賴 Swift AVFoundation），且目前倉庫尚未明確掛上開源授權條款，僅適合學習研究與極客把玩。
+
+🔗 **原项目仓库**：<https://github.com/ghuntley/blood-ouroboros>
 
 ### [書童 Pagekin v1.6.0](https://github.com/EthanYoQ/Pagekin) — 本機優先、作者主導的開源 AI 長篇小說寫作工作台，內建按章人物狀態時間線、伏筆到期提醒與逐段差異改稿
 
